@@ -256,6 +256,10 @@ async def generate(slug: str, params: dict, filename: str | None = None,
         from app.services import crm_planner
         await _simulate_latency(6.5, 8.5)
         return crm_planner.demo_response(params)
+    if slug == "email-agent":               # analyze -> draft -> review: let the pipeline play out
+        from app.services import email_agent
+        await _simulate_latency(4.5, 6.5)
+        return email_agent.demo_response(params)
     await _simulate_latency()
     if slug == "lead-finder":
         return _lead_finder(params, names)

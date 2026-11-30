@@ -107,21 +107,33 @@ async def _find_leads(feature: Feature, inp: RunInput) -> dict:
     return await _post(feature, {}, parts)
 
 
-async def _crm_planner(feature: Feature, inp: RunInput) -> dict:
-    """POST /crm/ai-dashboard with the CRM data as JSON (see api_docs/crm_planner.md).
-    Auth: `token` and `ssh-key` headers from CRM_PLANNER_API_TOKEN / CRM_PLANNER_API_SSH_KEY."""
-    headers = {name: value for name, env in (("token", "CRM_PLANNER_API_TOKEN"),
-                                             ("ssh-key", "CRM_PLANNER_API_SSH_KEY"))
-               if (value := get_setting(env).strip())}
+async def _post_json_ssh(feature: Feature, body: dict) -> dict:
+    """POST a JSON body to APIs that authenticate with `token` + `ssh-key` headers,
+    read from <PREFIX>_API_TOKEN / <PREFIX>_API_SSH_KEY."""
+    headers = {name: value for name, suffix in (("token", "_API_TOKEN"), ("ssh-key", "_API_SSH_KEY"))
+               if (value := get_setting(feature.env_prefix + suffix).strip())}
     async with httpx.AsyncClient(timeout=API_TIMEOUT) as client:
-        resp = await client.post(feature.api["url"], json=inp.params["crm"], headers=headers)
+        resp = await client.post(feature.api["url"], json=body, headers=headers)
     if resp.status_code >= 400:
         raise _upstream_error(feature, resp)
     try:
-        data = resp.json()
+        return resp.json()
     except ValueError:
         raise UpstreamError(f"{feature.name} API returned a non-JSON response")
+
+
+async def _crm_planner(feature: Feature, inp: RunInput) -> dict:
+    """POST /crm/ai-dashboard with the CRM data as JSON (see api_docs/crm_planner.md)."""
+    data = await _post_json_ssh(feature, inp.params["crm"])
     if not isinstance(data, dict) or not isinstance(data.get("ai_response"), dict):
+        raise UpstreamError(f"{feature.name} API returned an unexpected response")
+    return data
+
+
+async def _email_agent(feature: Feature, inp: RunInput) -> dict:
+    """POST /crm/generate-email with the request body as JSON (see api_docs/email_agent.md)."""
+    data = await _post_json_ssh(feature, inp.params["body"])
+    if not isinstance(data, dict) or not isinstance(data.get("generated_email"), dict):
         raise UpstreamError(f"{feature.name} API returned an unexpected response")
     return data
 
@@ -140,6 +152,7 @@ ADAPTERS = {
     "call-transcription": _transcribe,
     "lead-finder": _find_leads,
     "crm-ai-planner": _crm_planner,
+    "email-agent": _email_agent,
 }
 
 

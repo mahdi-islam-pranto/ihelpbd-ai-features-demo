@@ -17,6 +17,7 @@ from app.db import database
 from app.db.database import DatabaseUnavailable
 from app.services import history
 from app.services import crm_planner
+from app.services import email_agent
 from app.services import leads as lead_batch
 from app.services.api_client import RunInput, UpstreamError, run_feature
 
@@ -38,6 +39,7 @@ SAMPLE_URLS_FILE = SAMPLE_RECORDINGS_DIR / "urls.txt"
 # fn(params, live) -> params to send and save; raises ValueError (-> HTTP 400).
 PARAM_PREPARERS = {
     "crm-ai-planner": crm_planner.prepare,
+    "email-agent": email_agent.prepare,
 }
 
 
@@ -66,6 +68,12 @@ async def list_features():
 async def crm_planner_scenarios():
     """Demo CRMs for the CRM AI Planner (meta + full CRM data for the preview)."""
     return await run_in_threadpool(crm_planner.scenario_list)
+
+
+@router.get("/email-agent/samples")
+async def email_agent_samples():
+    """Demo CRM for the AI Email Agent: sender, leads with history, preset prompts."""
+    return await run_in_threadpool(email_agent.sample_data)
 
 
 @router.get("/samples/urls")

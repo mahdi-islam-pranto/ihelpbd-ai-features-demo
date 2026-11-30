@@ -1,0 +1,102 @@
+{% from "partials/icons.html" import icon %}
+{# AI Email Agent input: email type, recipient (CRM lead), brief, style, extra points, sender. Driven by js/email_input.js #}
+<div class="em-in" id="emIn" data-live="{{ 'true' if feature.is_live else 'false' }}">
+
+  <div class="em-types" role="radiogroup" aria-label="Email type">
+    <button type="button" class="em-type active" role="radio" aria-checked="true" data-type="general">
+      <span class="em-type-ico">{{ icon("mail", 15) }}</span>
+      <b>General</b><small>Written from your brief</small>
+    </button>
+    <button type="button" class="em-type" role="radio" aria-checked="false" data-type="customized">
+      <span class="em-type-ico">{{ icon("sparkles", 15) }}</span>
+      <b>Customized</b><small>Uses the lead's CRM history</small>
+    </button>
+  </div>
+
+  {# ---- 1. recipient ---- #}
+  <div class="em-step"><span class="em-step-n">1</span><span>To</span><small class="muted" id="emToHint">Pick a lead from the CRM</small></div>
+  <div class="em-leads" id="emLeads" role="radiogroup" aria-label="Recipient">
+    <div class="em-skel"></div><div class="em-skel"></div><div class="em-skel"></div>
+  </div>
+
+  <div class="em-manual hidden" id="emManual">
+    <div class="em-grid2">
+      <label class="field"><span>Name <span class="req">*</span></span><input type="text" id="emToName" placeholder="e.g. Sadia Islam" autocomplete="off"></label>
+      <label class="field"><span>Email</span><input type="email" id="emToEmail" placeholder="sadia@company.com" autocomplete="off"></label>
+      <label class="field"><span>Company</span><input type="text" id="emToCompany" placeholder="Company name" autocomplete="off"></label>
+      <label class="field"><span>Job title</span><input type="text" id="emToTitle" placeholder="e.g. Procurement Lead" autocomplete="off"></label>
+    </div>
+  </div>
+
+  <div class="em-own hidden" id="emOwn">
+    {% if not feature.is_live %}<p class="em-note">{{ icon("info", 12) }} Your own lead data needs the live API. This feature is in demo mode.</p>{% endif %}
+    <textarea id="emOwnJson" class="input em-json" rows="7" spellcheck="false" placeholder='{"lead_infos": {"email_receiver": "…"}, "lead_details": {…}, "previous_emails": [ … ], …}'></textarea>
+    <div class="em-json-bar">
+      <small id="emOwnStat" class="muted">Paste a lead's CRM data as JSON.</small>
+      <button type="button" class="btn btn-ghost btn-sm" id="emOwnTemplate">{{ icon("file", 12) }} Template</button>
+    </div>
+  </div>
+
+  <div class="em-crm hidden" id="emCrm"></div>
+
+  {# ---- 2. brief ---- #}
+  <div class="em-step"><span class="em-step-n">2</span><span>What should the email say?</span></div>
+  <div class="em-brief">
+    <textarea id="emPrompt" class="input" rows="4" maxlength="4000" placeholder="e.g. Let the client know our office is closed on 25-26 December…"></textarea>
+    <span class="em-count" id="emPromptCount">0</span>
+  </div>
+  <div class="em-ideas" id="emIdeas"></div>
+
+  {# ---- 3. style ---- #}
+  <div class="em-step"><span class="em-step-n">3</span><span>Style</span></div>
+  <div class="em-style">
+    <div class="em-row-label">Tone</div>
+    <div class="em-chips" id="emTones" role="radiogroup" aria-label="Tone"></div>
+    <div class="em-row-label">Length</div>
+    <div class="em-seg" id="emLength" role="radiogroup" aria-label="Length">
+      <button type="button" data-len="short" role="radio">Short</button>
+      <button type="button" data-len="medium" role="radio">Medium</button>
+      <button type="button" data-len="detailed" role="radio">Detailed</button>
+    </div>
+    <div class="em-row-label">Language</div>
+    <select id="emLang" class="input em-lang" aria-label="Language"></select>
+  </div>
+
+  {# ---- 4. extra points ---- #}
+  <div class="em-step"><span class="em-step-n">4</span><span>Points to include</span><small class="muted">optional</small></div>
+  <div class="em-tags" id="emTags">
+    <input type="text" id="emTagInput" placeholder="Type a point and press Enter" maxlength="500" autocomplete="off">
+  </div>
+
+  {# ---- sender ---- #}
+  <button type="button" class="em-from" id="emFromToggle" aria-expanded="false">
+    <span class="em-from-av" id="emFromAv"></span>
+    <span class="em-from-main"><small>From</small><b id="emFromSummary">…</b></span>
+    {{ icon("chevron-down", 12) }}
+  </button>
+  <div class="em-from-box hidden" id="emFrom">
+    <div class="em-grid2">
+      <label class="field"><span>Your name <span class="req">*</span></span><input type="text" data-sender="name"></label>
+      <label class="field"><span>Job title</span><input type="text" data-sender="title"></label>
+      <label class="field"><span>Company</span><input type="text" data-sender="company"></label>
+      <label class="field"><span>Email</span><input type="email" data-sender="email"></label>
+      <label class="field"><span>Phone</span><input type="text" data-sender="phone"></label>
+      <label class="field"><span>Website</span><input type="text" data-sender="website"></label>
+    </div>
+    <small class="muted">Used for the signature. Saved in this browser.</small>
+  </div>
+
+  <button class="btn btn-primary btn-block em-run" id="runBtn" disabled>{{ icon("sparkles", 13) }} <span id="emRunLabel">{{ feature.run_label }}</span></button>
+</div>
+
+{# CRM history drawer (opened from the lead summary) #}
+<div class="em-drawer" id="emDrawer" hidden>
+  <div class="em-drawer-bg" data-close></div>
+  <aside class="em-drawer-panel" role="dialog" aria-modal="true" aria-labelledby="emDrawerTitle">
+    <div class="em-drawer-head">
+      <div id="emDrawerTitle" class="em-drawer-title"></div>
+      <button type="button" class="icon-btn sm" data-close title="Close" aria-label="Close">{{ icon("x", 13) }}</button>
+    </div>
+    <div class="em-drawer-body" id="emDrawerBody"></div>
+  </aside>
+</div>

@@ -1,0 +1,191 @@
+{
+  "status": "success",
+  "email_type": "general",
+  "evaluation": "approved",
+  "evaluation_score": 9,
+  "evaluation_feedback": "",
+  "evaluation_attempts": 3,
+  "previous_email_summary": "",
+  "previous_call_summary": "",
+  "previous_message_summary": "",
+  "previous_tasks_summary": "",
+  "previous_followups_summary": "",
+  "previous_notes_summary": "",
+  "lead_analysis": {},
+  "generated_email": {
+    "subject": "WhatsApp Customer Follow-Ups Webinar Invitation",
+    "greeting": "Dear Tanvir Hasan,",
+    "body": "I’m inviting you to our free webinar, “Automate customer follow-ups with WhatsApp,” on Thursday 10 December at 3:00 PM Dhaka time. The 45-minute session will be held on Zoom and will focus on automating customer follow-ups with WhatsApp, giving you a dedicated opportunity to explore this topic in the context of your work at SwiftCargo Logistics.\n\nAs IT Director, you may find the session useful for considering how WhatsApp follow-ups could fit into your customer communication approach. Attendance is limited to 100 seats, and a recording will be sent to everyone who registers, so you can still review the session if you are unable to join live.",
+    "call_to_action": "Register at ihelpcrm.com/webinar.",
+    "closing": "Best regards,",
+    "signature": "Mahdi Islam\nAccount Executive | iHelp CRM\n+880 1700 000001 | mahdi@ihelpcrm.com\nwww.ihelpcrm.com",
+    "full_email": "Dear Tanvir Hasan,\n\nI’m inviting you to our free webinar, “Automate customer follow-ups with WhatsApp,” on Thursday 10 December at 3:00 PM Dhaka time. The 45-minute session will be held on Zoom and will focus on automating customer follow-ups with WhatsApp, giving you a dedicated opportunity to explore this topic in the context of your work at SwiftCargo Logistics.\n\nAs IT Director, you may find the session useful for considering how WhatsApp follow-ups could fit into your customer communication approach. Attendance is limited to 100 seats, and a recording will be sent to everyone who registers, so you can still review the session if you are unable to join live.\n\nRegister at ihelpcrm.com/webinar.\n\nBest regards,\nMahdi Islam\nAccount Executive | iHelp CRM\n+880 1700 000001 | mahdi@ihelpcrm.com\nwww.ihelpcrm.com",
+    "crm_points_used": [
+      "Free webinar titled “Automate customer follow-ups with WhatsApp”",
+      "Thursday 10 December at 3:00 PM Dhaka time",
+      "45-minute session on Zoom",
+      "Registration link: ihelpcrm.com/webinar",
+      "Seats are limited to 100",
+      "A recording will be sent to everyone who registers",
+      "Recipient is Tanvir Hasan, IT Director at SwiftCargo Logistics"
+    ]
+  },
+  "openai_api_metadata": [
+    {
+      "token_usage": {
+        "completion_tokens": 204,
+        "prompt_tokens": 1350,
+        "total_tokens": 1554,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 244,
+          "cached_tokens": 1103
+        }
+      },
+      "model_provider": "openai",
+      "model_name": "gpt-6-luna",
+      "system_fingerprint": null,
+      "id": "chatcmpl-EpsQfNd1yqUjdoo1x4tRzh9A1mAYP",
+      "service_tier": "default",
+      "finish_reason": "stop",
+      "logprobs": null,
+      "step": "EmailDraft"
+    },
+    {
+      "token_usage": {
+        "completion_tokens": 359,
+        "prompt_tokens": 1748,
+        "total_tokens": 2107,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 215,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 443,
+          "cached_tokens": 1302
+        }
+      },
+      "model_provider": "openai",
+      "model_name": "gpt-6-luna",
+      "system_fingerprint": null,
+      "id": "chatcmpl-EpsQhOR6GyPmJ1Q6wRT5Bi1bKwLnu",
+      "service_tier": "default",
+      "finish_reason": "stop",
+      "logprobs": null,
+      "step": "EmailEvaluation"
+    },
+    {
+      "token_usage": {
+        "completion_tokens": 252,
+        "prompt_tokens": 1614,
+        "total_tokens": 1866,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 508,
+          "cached_tokens": 1103
+        }
+      },
+      "model_provider": "openai",
+      "model_name": "gpt-6-luna",
+      "system_fingerprint": null,
+      "id": "chatcmpl-EpsQlWdaB4jh7HwwCq1Yru7XUalry",
+      "service_tier": "default",
+      "finish_reason": "stop",
+      "logprobs": null,
+      "step": "EmailDraft"
+    },
+    {
+      "token_usage": {
+        "completion_tokens": 521,
+        "prompt_tokens": 1793,
+        "total_tokens": 2314,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 438,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 488,
+          "cached_tokens": 1302
+        }
+      },
+      "model_provider": "openai",
+      "model_name": "gpt-6-luna",
+      "system_fingerprint": null,
+      "id": "chatcmpl-EpsQoPCgJue82dvTpVteQRTBquPyw",
+      "service_tier": "default",
+      "finish_reason": "stop",
+      "logprobs": null,
+      "step": "EmailEvaluation"
+    },
+    {
+      "token_usage": {
+        "completion_tokens": 266,
+        "prompt_tokens": 1575,
+        "total_tokens": 1841,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 469,
+          "cached_tokens": 1103
+        }
+      },
+      "model_provider": "openai",
+      "model_name": "gpt-6-luna",
+      "system_fingerprint": null,
+      "id": "chatcmpl-EpsQttkCKmrF3mE5AnTztBMPJnxbZ",
+      "service_tier": "default",
+      "finish_reason": "stop",
+      "logprobs": null,
+      "step": "EmailDraft"
+    },
+    {
+      "token_usage": {
+        "completion_tokens": 320,
+        "prompt_tokens": 1810,
+        "total_tokens": 2130,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 291,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 505,
+          "cached_tokens": 1302
+        }
+      },
+      "model_provider": "openai",
+      "model_name": "gpt-6-luna",
+      "system_fingerprint": null,
+      "id": "chatcmpl-EpsQwkUPgUccHuKe8sKGMNd00aMmS",
+      "service_tier": "default",
+      "finish_reason": "stop",
+      "logprobs": null,
+      "step": "EmailEvaluation"
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "status": "success",
+  "email_type": "general",
+  "evaluation": "approved",
+  "evaluation_score": 9,
+  "evaluation_feedback": "",
+  "evaluation_attempts": 1,
+  "previous_email_summary": "",
+  "previous_call_summary": "",
+  "previous_message_summary": "",
+  "previous_tasks_summary": "",
+  "previous_followups_summary": "",
+  "previous_notes_summary": "",
+  "lead_analysis": {},
+  "generated_email": {
+    "subject": "Reminder: Invoice INV-2026-1142 Payment",
+    "greeting": "Dear Nadia Rahman,",
+    "body": "Invoice INV-2026-1142 for BDT 300,000 was due on 20 November and remains unpaid. Bank transfer details are included on the invoice.\n\nIf you have already paid, please disregard this reminder.",
+    "call_to_action": "Please arrange payment or let us know if there is an issue with the invoice.",
+    "closing": "Kind regards,",
+    "signature": "Mahdi Islam\nAccount Executive | iHelp CRM\n+880 1700 000001 | mahdi@ihelpcrm.com\nwww.ihelpcrm.com",
+    "full_email": "Dear Nadia Rahman,\n\nInvoice INV-2026-1142 for BDT 300,000 was due on 20 November and remains unpaid. Bank transfer details are included on the invoice.\n\nIf you have already paid, please disregard this reminder.\n\nPlease arrange payment or let us know if there is an issue with the invoice.\n\nKind regards,\nMahdi Islam\nAccount Executive | iHelp CRM\n+880 1700 000001 | mahdi@ihelpcrm.com\nwww.ihelpcrm.com",
+    "crm_points_used": [
+      "Invoice INV-2026-1142 is for BDT 300,000.",
+      "The invoice was due on 20 November and is still unpaid.",
+      "Bank transfer details are on the invoice.",
+      "The recipient should disregard the reminder if payment has already been made."
+    ]
+  },
+  "openai_api_metadata": [
+    {
+      "token_usage": {
+        "completion_tokens": 226,
+        "prompt_tokens": 1349,
+        "total_tokens": 1575,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 57,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 243,
+          "cached_tokens": 1103
+        }
+      },
+      "model_provider": "openai",
+      "model_name": "gpt-6-luna",
+      "system_fingerprint": null,
+      "id": "chatcmpl-EpsEy8F62QHrYmCPhFQiUJ8ZLH8VE",
+      "service_tier": "default",
+      "finish_reason": "stop",
+      "logprobs": null,
+      "step": "EmailDraft"
+    },
+    {
+      "token_usage": {
+        "completion_tokens": 305,
+        "prompt_tokens": 1702,
+        "total_tokens": 2007,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 276,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 397,
+          "cached_tokens": 1302
+        }
+      },
+      "model_provider": "openai",
+      "model_name": "gpt-6-luna",
+      "system_fingerprint": null,
+      "id": "chatcmpl-EpsF0b3wPiHbd8KzVVNYWsCnzmKHG",
+      "service_tier": "default",
+      "finish_reason": "stop",
+      "logprobs": null,
+      "step": "EmailEvaluation"
+    }
+  ]
+}

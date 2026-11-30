@@ -1,0 +1,148 @@
+{
+  "status": "success",
+  "email_type": "customized",
+  "evaluation": "approved",
+  "evaluation_score": 8,
+  "evaluation_feedback": "Issues:\n- The body contains two separate calls to action: asking whether Rafiq reviewed the proposal and whether he wants a conversation. The standard requires one clear next step.\n\nHow to fix:\nCombine these into one low-effort ask, such as asking Rafiq to let you know whether a short conversation this week would help with any questions about the proposal. Remove the separate review-status question.",
+  "evaluation_attempts": 1,
+  "previous_email_summary": "Mahdi sent the proposal on 8 October, covering lead management and WhatsApp integration for 12 store managers. On 22 October, Mahdi asked whether Rafiq had reviewed it; no reply by email is recorded.",
+  "previous_call_summary": "On 3 October, Rafiq said store managers track leads in Excel and lose walk-in inquiries; WhatsApp is their main customer channel and is especially important to them. He said they wanted to start before the Eid season in March. Mahdi said he would prepare a proposal that week; it was sent on 8 October.",
+  "previous_message_summary": "On 25 October, Rafiq apologized for being busy with year-end targets and said he would review the proposal soon.",
+  "previous_tasks_summary": "The proposal-send task is marked completed. No other tasks are recorded.",
+  "previous_followups_summary": "The follow-up on the proposal decision was due 10 November and is marked overdue; no completion is recorded.",
+  "previous_notes_summary": "Internal note says another CRM vendor also pitched GreenLeaf and describes Rafiq as price-sensitive. It notes a possible discount of up to 10%, not to be mentioned unless asked.",
+  "lead_analysis": {
+    "email_summary": "Mahdi sent the proposal on 8 October, covering lead management and WhatsApp integration for 12 store managers. On 22 October, Mahdi asked whether Rafiq had reviewed it; no reply by email is recorded.",
+    "call_summary": "On 3 October, Rafiq said store managers track leads in Excel and lose walk-in inquiries; WhatsApp is their main customer channel and is especially important to them. He said they wanted to start before the Eid season in March. Mahdi said he would prepare a proposal that week; it was sent on 8 October.",
+    "message_summary": "On 25 October, Rafiq apologized for being busy with year-end targets and said he would review the proposal soon.",
+    "task_summary": "The proposal-send task is marked completed. No other tasks are recorded.",
+    "followup_summary": "The follow-up on the proposal decision was due 10 November and is marked overdue; no completion is recorded.",
+    "notes_summary": "Internal note says another CRM vendor also pitched GreenLeaf and describes Rafiq as price-sensitive. It notes a possible discount of up to 10%, not to be mentioned unless asked.",
+    "interaction_timeline": "On 3 October, Rafiq described lost walk-in leads, Excel tracking, the importance of WhatsApp, and a desired start before the March Eid season. Mahdi sent a proposal for 12 store managers on 8 October and checked in by email on 22 October. Rafiq replied on WhatsApp on 25 October that year-end targets had kept him busy and he would review it soon; the proposal-decision follow-up due 10 November remains overdue.",
+    "last_interaction": "WhatsApp, 25 October 2026: Rafiq said he was busy with year-end targets and would look at the proposal soon.",
+    "relationship_stage": "proposal / negotiation",
+    "lead_sentiment": "Busy and not yet engaged with the proposal; he expressed an intention to review it, but no decision or objection is recorded.",
+    "needs_and_pain_points": [
+      "Store managers currently track leads in Excel.",
+      "Walk-in inquiries are being lost.",
+      "WhatsApp is their main customer channel and a key requirement.",
+      "They wanted to start before the Eid season in March."
+    ],
+    "objections_or_concerns": [],
+    "commitments_owed_to_lead": [],
+    "commitments_owed_by_lead": [
+      "Rafiq said on 25 October he would review the proposal soon; no review or decision is recorded."
+    ],
+    "key_facts": [
+      "Rafiq Chowdhury is Head of Sales at GreenLeaf Retail.",
+      "The proposal covers lead management and WhatsApp integration.",
+      "The proposal was for 12 store managers.",
+      "Rafiq identified WhatsApp as a key requirement.",
+      "Rafiq said GreenLeaf wanted to start before the Eid season in March."
+    ],
+    "internal_only_info": [
+      "Another CRM vendor also pitched GreenLeaf.",
+      "Internal note describes Rafiq as price-sensitive.",
+      "A discount of up to 10% may be available; do not mention unless asked."
+    ],
+    "things_to_avoid": [
+      "Do not imply Rafiq has reviewed or approved the proposal.",
+      "Do not present a discount unless Rafiq asks."
+    ],
+    "recommended_email_angle": "Re-engage warmly and acknowledge that year-end targets were keeping Rafiq busy, without implying he has reviewed the proposal. Briefly reference the proposal for the 12 store managers and the March timing he mentioned; ask whether he has had a chance to review it and whether a short conversation would help clarify any questions."
+  },
+  "generated_email": {
+    "subject": "Proposal for GreenLeaf’s Store Managers",
+    "greeting": "Hi Rafiq,",
+    "body": "When we last spoke on WhatsApp on 25 October, you mentioned year-end targets were keeping you busy. I’m following up on the proposal for lead management and WhatsApp integration for your 12 store managers, with your goal of getting started before the March Eid season in mind.\n\nHave you had a chance to look it over? I’d be glad to help clarify anything that would make it easier to assess.",
+    "call_to_action": "Would a short conversation this week be useful?",
+    "closing": "Best regards,",
+    "signature": "Mahdi Islam\nAccount Executive | iHelp CRM\n+880 1700 000001 | mahdi@ihelpcrm.com\nwww.ihelpcrm.com",
+    "full_email": "Hi Rafiq,\n\nWhen we last spoke on WhatsApp on 25 October, you mentioned year-end targets were keeping you busy. I’m following up on the proposal for lead management and WhatsApp integration for your 12 store managers, with your goal of getting started before the March Eid season in mind.\n\nHave you had a chance to look it over? I’d be glad to help clarify anything that would make it easier to assess.\n\nWould a short conversation this week be useful?\n\nBest regards,\nMahdi Islam\nAccount Executive | iHelp CRM\n+880 1700 000001 | mahdi@ihelpcrm.com\nwww.ihelpcrm.com",
+    "crm_points_used": [
+      "Rafiq said on 25 October that year-end targets were keeping him busy and he would review the proposal soon.",
+      "The proposal covers lead management and WhatsApp integration for 12 store managers.",
+      "GreenLeaf wanted to start before the Eid season in March."
+    ]
+  },
+  "openai_api_metadata": [
+    {
+      "token_usage": {
+        "completion_tokens": 951,
+        "prompt_tokens": 1787,
+        "total_tokens": 2738,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 152,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 564,
+          "cached_tokens": 1220
+        }
+      },
+      "model_provider": "openai",
+      "model_name": "gpt-6-luna",
+      "system_fingerprint": null,
+      "id": "chatcmpl-EpsFBkZ4vp2Tl5x3AUBcZVOQndI3N",
+      "service_tier": "default",
+      "finish_reason": "stop",
+      "logprobs": null,
+      "step": "LeadAnalysis"
+    },
+    {
+      "token_usage": {
+        "completion_tokens": 191,
+        "prompt_tokens": 2226,
+        "total_tokens": 2417,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 748,
+          "cached_tokens": 1475
+        }
+      },
+      "model_provider": "openai",
+      "model_name": "gpt-6-luna",
+      "system_fingerprint": null,
+      "id": "chatcmpl-EpsFJnlMgV0oxbRXCLP8tfXTTcz9v",
+      "service_tier": "default",
+      "finish_reason": "stop",
+      "logprobs": null,
+      "step": "EmailDraft"
+    },
+    {
+      "token_usage": {
+        "completion_tokens": 280,
+        "prompt_tokens": 2237,
+        "total_tokens": 2517,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 177,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 932,
+          "cached_tokens": 1302
+        }
+      },
+      "model_provider": "openai",
+      "model_name": "gpt-6-luna",
+      "system_fingerprint": null,
+      "id": "chatcmpl-EpsFMQwqWO2kmdPx1nyw9dzXnQNz9",
+      "service_tier": "default",
+      "finish_reason": "stop",
+      "logprobs": null,
+      "step": "EmailEvaluation"
+    }
+  ]
+}

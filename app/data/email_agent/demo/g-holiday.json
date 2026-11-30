@@ -1,0 +1,84 @@
+{
+  "status": "success",
+  "email_type": "general",
+  "evaluation": "approved",
+  "evaluation_score": 10,
+  "evaluation_feedback": "",
+  "evaluation_attempts": 1,
+  "previous_email_summary": "",
+  "previous_call_summary": "",
+  "previous_message_summary": "",
+  "previous_tasks_summary": "",
+  "previous_followups_summary": "",
+  "previous_notes_summary": "",
+  "lead_analysis": {},
+  "generated_email": {
+    "subject": "Holiday Office Closure on 25–26 December",
+    "greeting": "Hi Nadia,",
+    "body": "Our office will be closed on 25 and 26 December for the holidays. During that time, support will be available by email only.\n\nFor urgent issues, please call our hotline. Wishing you and the Delta Foods team happy holidays.",
+    "call_to_action": "",
+    "closing": "Best regards,",
+    "signature": "Mahdi Islam\nCustomer Success Manager | iHelp CRM\n+880 1700 000001 | mahdi@ihelpcrm.com\nwww.ihelpcrm.com",
+    "full_email": "Hi Nadia,\n\nOur office will be closed on 25 and 26 December for the holidays. During that time, support will be available by email only.\n\nFor urgent issues, please call our hotline. Wishing you and the Delta Foods team happy holidays.\n\nBest regards,\nMahdi Islam\nCustomer Success Manager | iHelp CRM\n+880 1700 000001 | mahdi@ihelpcrm.com\nwww.ihelpcrm.com",
+    "crm_points_used": [
+      "Office closed on 25–26 December for the holidays",
+      "Support available by email only during the closure",
+      "Urgent issues should be directed to the hotline",
+      "Wish Nadia happy holidays"
+    ]
+  },
+  "openai_api_metadata": [
+    {
+      "token_usage": {
+        "completion_tokens": 130,
+        "prompt_tokens": 1327,
+        "total_tokens": 1457,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 221,
+          "cached_tokens": 1103
+        }
+      },
+      "model_provider": "openai",
+      "model_name": "gpt-6-luna",
+      "system_fingerprint": null,
+      "id": "chatcmpl-EpsEsyrkIinnzDnM0gimhg9WdDsA7",
+      "service_tier": "default",
+      "finish_reason": "stop",
+      "logprobs": null,
+      "step": "EmailDraft"
+    },
+    {
+      "token_usage": {
+        "completion_tokens": 296,
+        "prompt_tokens": 1648,
+        "total_tokens": 1944,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 267,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 343,
+          "cached_tokens": 1302
+        }
+      },
+      "model_provider": "openai",
+      "model_name": "gpt-6-luna",
+      "system_fingerprint": null,
+      "id": "chatcmpl-EpsEu18NXwjm3jV2j4JLvncSKFxXh",
+      "service_tier": "default",
+      "finish_reason": "stop",
+      "logprobs": null,
+      "step": "EmailEvaluation"
+    }
+  ]
+}

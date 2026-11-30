@@ -1,0 +1,144 @@
+{
+  "status": "success",
+  "email_type": "customized",
+  "evaluation": "approved",
+  "evaluation_score": 9,
+  "evaluation_feedback": "",
+  "evaluation_attempts": 1,
+  "previous_email_summary": "Nadia reported SMS delivery delays on 14 Oct; Mahdi said on 15 Oct that the operator route issue was fixed and delivery was back under 10 seconds. On 20 Nov, Nadia asked whether about 15 Chattogram sales staff could be added to the account.",
+  "previous_call_summary": "In the 21 Nov account review, Nadia said the team was happy and the order pipeline view saved time. She wants the Chattogram branch on the same account, with access limited to its own region's customers. Mahdi said he would include region-based access in the renewal offer and send it before mid-December, ahead of the budget close.",
+  "previous_message_summary": "On 22 Nov, Nadia said she had referred SwiftCargo to iHelp CRM and that Tanvir should be in touch.",
+  "previous_tasks_summary": "The SMS delay ticket was completed on 15 Oct. The renewal offer, including Chattogram seats, remains open.",
+  "previous_followups_summary": "The renewal offer including Chattogram seats is due 5 Dec 2026 and is still open. Mahdi also said on the 21 Nov call that it would be sent before mid-December.",
+  "previous_notes_summary": "Internal note confirms the SwiftCargo referral and says to thank Nadia. Internal pricing and loyalty details are excluded from the email brief.",
+  "lead_analysis": {
+    "email_summary": "Nadia reported SMS delivery delays on 14 Oct; Mahdi said on 15 Oct that the operator route issue was fixed and delivery was back under 10 seconds. On 20 Nov, Nadia asked whether about 15 Chattogram sales staff could be added to the account.",
+    "call_summary": "In the 21 Nov account review, Nadia said the team was happy and the order pipeline view saved time. She wants the Chattogram branch on the same account, with access limited to its own region's customers. Mahdi said he would include region-based access in the renewal offer and send it before mid-December, ahead of the budget close.",
+    "message_summary": "On 22 Nov, Nadia said she had referred SwiftCargo to iHelp CRM and that Tanvir should be in touch.",
+    "task_summary": "The SMS delay ticket was completed on 15 Oct. The renewal offer, including Chattogram seats, remains open.",
+    "followup_summary": "The renewal offer including Chattogram seats is due 5 Dec 2026 and is still open. Mahdi also said on the 21 Nov call that it would be sent before mid-December.",
+    "notes_summary": "Internal note confirms the SwiftCargo referral and says to thank Nadia. Internal pricing and loyalty details are excluded from the email brief.",
+    "interaction_timeline": "Nadia reported delayed order-confirmation SMS on 14 Oct; Mahdi reported the issue fixed the next day. On 20–21 Nov, she discussed adding the Chattogram branch and specified regional access, while Mahdi committed to including this in the renewal offer before mid-December. On 22 Nov, Nadia messaged that she had referred SwiftCargo and that Tanvir should be in touch.",
+    "last_interaction": "WhatsApp, 22 Nov 2026: Nadia said she had referred SwiftCargo and that Tanvir should be in touch.",
+    "relationship_stage": "customer",
+    "lead_sentiment": "Positive: Nadia said the team is happy and the order pipeline view saves time; she also referred SwiftCargo.",
+    "needs_and_pain_points": [
+      "Add about 15 Chattogram sales staff to the existing account.",
+      "Restrict the Chattogram team's access to its own region's customers."
+    ],
+    "objections_or_concerns": [],
+    "commitments_owed_to_lead": [
+      "Send the renewal offer including Chattogram seats and region-based access; open, due 5 Dec 2026, and promised before mid-December."
+    ],
+    "commitments_owed_by_lead": [],
+    "key_facts": [
+      "Nadia Rahman is Operations Manager at Delta Foods Ltd.",
+      "Nadia referred SwiftCargo; she said Tanvir should be in touch.",
+      "The planned Chattogram branch is expected to open in February with about 15 sales staff.",
+      "Nadia wants the branch on the same account with access limited by region.",
+      "Nadia said the budget closes in mid-December."
+    ],
+    "internal_only_info": [
+      "Internal note lists renewal pricing of BDT 1,650,000 per year for 50 seats.",
+      "Internal note lists two months free on the new 15 seats if renewed before 31 Dec."
+    ],
+    "things_to_avoid": [
+      "Do not disclose internal pricing or loyalty terms in a thank-you email unless separately approved for sharing.",
+      "Do not imply Tanvir has already contacted iHelp CRM."
+    ],
+    "recommended_email_angle": "Lead with a warm, direct thank-you for referring SwiftCargo and acknowledge Tanvir by name. Keep the email focused on appreciation; avoid suggesting the referral has progressed further than Nadia said."
+  },
+  "generated_email": {
+    "subject": "Thank You for the SwiftCargo Referral",
+    "greeting": "Hi Nadia,",
+    "body": "Following your WhatsApp message on 22 November, I wanted to thank you for referring SwiftCargo to us. I appreciate you letting me know that Tanvir should be in touch.\n\nWe value your trust in iHelp CRM and are grateful that you thought of us. Thank you again for making the introduction.",
+    "call_to_action": "",
+    "closing": "Best regards,",
+    "signature": "Mahdi Islam\nAccount Executive | iHelp CRM\n+880 1700 000001 | mahdi@ihelpcrm.com\nwww.ihelpcrm.com",
+    "full_email": "Hi Nadia,\n\nFollowing your WhatsApp message on 22 November, I wanted to thank you for referring SwiftCargo to us. I appreciate you letting me know that Tanvir should be in touch.\n\nWe value your trust in iHelp CRM and are grateful that you thought of us. Thank you again for making the introduction.\n\nBest regards,\nMahdi Islam\nAccount Executive | iHelp CRM\n+880 1700 000001 | mahdi@ihelpcrm.com\nwww.ihelpcrm.com",
+    "crm_points_used": [
+      "Nadia said she had referred SwiftCargo.",
+      "Nadia said Tanvir should be in touch."
+    ]
+  },
+  "openai_api_metadata": [
+    {
+      "token_usage": {
+        "completion_tokens": 928,
+        "prompt_tokens": 1908,
+        "total_tokens": 2836,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 130,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 685,
+          "cached_tokens": 1220
+        }
+      },
+      "model_provider": "openai",
+      "model_name": "gpt-6-luna",
+      "system_fingerprint": null,
+      "id": "chatcmpl-EpsHCF9CAXeoZlo7ah7GWbvEnEd0q",
+      "service_tier": "default",
+      "finish_reason": "stop",
+      "logprobs": null,
+      "step": "LeadAnalysis"
+    },
+    {
+      "token_usage": {
+        "completion_tokens": 306,
+        "prompt_tokens": 2207,
+        "total_tokens": 2513,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 152,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 729,
+          "cached_tokens": 1475
+        }
+      },
+      "model_provider": "openai",
+      "model_name": "gpt-6-luna",
+      "system_fingerprint": null,
+      "id": "chatcmpl-EpsHJd3eybGRMMbrllh40ZevkWCBT",
+      "service_tier": "default",
+      "finish_reason": "stop",
+      "logprobs": null,
+      "step": "EmailDraft"
+    },
+    {
+      "token_usage": {
+        "completion_tokens": 310,
+        "prompt_tokens": 2150,
+        "total_tokens": 2460,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 281,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 845,
+          "cached_tokens": 1302
+        }
+      },
+      "model_provider": "openai",
+      "model_name": "gpt-6-luna",
+      "system_fingerprint": null,
+      "id": "chatcmpl-EpsHMjw3aU1Yg65EFjM1JjcF5kuMp",
+      "service_tier": "default",
+      "finish_reason": "stop",
+      "logprobs": null,
+      "step": "EmailEvaluation"
+    }
+  ]
+}

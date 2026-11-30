@@ -1,0 +1,157 @@
+{
+  "status": "success",
+  "email_type": "customized",
+  "evaluation": "approved",
+  "evaluation_score": 8,
+  "evaluation_feedback": "Issues:\n- The follow-up question is included in the email body, but the standard requires the call to action to be provided separately, not repeated in the body.\n\nHow to fix:\nMove “Would a short review with you and your CTO before 15 December be useful? If so, please share a time that works for you both.” into the separate call-to-action field and remove it from the email body.",
+  "evaluation_attempts": 1,
+  "previous_email_summary": "On 26 Nov, Tanvir thanked Mahdi for the demo, said the team liked the dispatch view, and requested API documentation and information on data security. He noted the board meets on 15 Dec.",
+  "previous_call_summary": "In the 25 Nov demo, Tanvir said dispatchers handle about 600 calls daily, with nothing logged against shipments. He emphasized that API integration with SwiftCargo’s tracking system matters and asked whether ticket updates can be pushed; Mahdi said this is possible through webhooks and promised API documentation. Tanvir asked about data hosting; Mahdi said the data center is in Dhaka and promised a security overview. Tanvir said that, if the board approves on 15 Dec, they would like a pilot at one hub, probably Chattogram.",
+  "previous_message_summary": "On 27 Nov, Tanvir said he had shared the demo recording with SwiftCargo’s CTO, who may join the next call.",
+  "previous_tasks_summary": "The demo is completed. Sending the API documentation and security overview remains pending; the task was due 28 Nov and is overdue.",
+  "previous_followups_summary": "An open follow-up to propose a Chattogram hub pilot is due 2 Dec. Tanvir’s board meets 15 Dec.",
+  "previous_notes_summary": "Internal notes identify Tanvir as the champion and the CTO as the decision maker. They say the board decides the budget on 15 Dec. A free 30-day pilot for one hub has internal sales-manager approval, but this offer is not recorded as having been shared with Tanvir.",
+  "lead_analysis": {
+    "email_summary": "On 26 Nov, Tanvir thanked Mahdi for the demo, said the team liked the dispatch view, and requested API documentation and information on data security. He noted the board meets on 15 Dec.",
+    "call_summary": "In the 25 Nov demo, Tanvir said dispatchers handle about 600 calls daily, with nothing logged against shipments. He emphasized that API integration with SwiftCargo’s tracking system matters and asked whether ticket updates can be pushed; Mahdi said this is possible through webhooks and promised API documentation. Tanvir asked about data hosting; Mahdi said the data center is in Dhaka and promised a security overview. Tanvir said that, if the board approves on 15 Dec, they would like a pilot at one hub, probably Chattogram.",
+    "message_summary": "On 27 Nov, Tanvir said he had shared the demo recording with SwiftCargo’s CTO, who may join the next call.",
+    "task_summary": "The demo is completed. Sending the API documentation and security overview remains pending; the task was due 28 Nov and is overdue.",
+    "followup_summary": "An open follow-up to propose a Chattogram hub pilot is due 2 Dec. Tanvir’s board meets 15 Dec.",
+    "notes_summary": "Internal notes identify Tanvir as the champion and the CTO as the decision maker. They say the board decides the budget on 15 Dec. A free 30-day pilot for one hub has internal sales-manager approval, but this offer is not recorded as having been shared with Tanvir.",
+    "interaction_timeline": "Mahdi confirmed a demo by email on 18 Nov, and the demo took place on 25 Nov. Tanvir described the call-logging problem, asked about API capability and data hosting, and discussed a possible one-hub pilot after board approval. On 26 Nov he requested API and security materials and mentioned the 15 Dec board meeting; on 27 Nov he said he had shared the recording with the CTO, who may join the next call.",
+    "last_interaction": "LinkedIn message on 27 Nov 2026: Tanvir said he had shared the demo recording with the CTO, who may join the next call.",
+    "relationship_stage": "engaged / evaluating",
+    "lead_sentiment": "Positive but evaluating: Tanvir said the team liked the dispatch view and is preparing for a board decision; API fit and data security are important to him.",
+    "needs_and_pain_points": [
+      "Log roughly 600 daily dispatcher calls against customer shipments.",
+      "Connect ticket updates to SwiftCargo’s existing tracking system, potentially through webhooks.",
+      "Provide API documentation and data-security information for board consideration.",
+      "Potentially pilot at one hub, probably Chattogram, if the board approves."
+    ],
+    "objections_or_concerns": [
+      "Needs confidence that the API can push ticket updates into SwiftCargo’s tracking system.",
+      "Needs clarity on data hosting and security, which SwiftCargo clients ask about."
+    ],
+    "commitments_owed_to_lead": [
+      "Send API documentation, promised by Mahdi on the 25 Nov call; pending and overdue (task due 28 Nov).",
+      "Send the security overview, promised by Mahdi on the 25 Nov call; pending and overdue (task due 28 Nov)."
+    ],
+    "commitments_owed_by_lead": [],
+    "key_facts": [
+      "Tanvir Hasan is SwiftCargo Logistics’ IT Director.",
+      "SwiftCargo dispatchers handle about 600 calls a day, according to Tanvir.",
+      "Tanvir said the team liked the dispatch view.",
+      "The demo covered call center integration and the open API.",
+      "Mahdi said data is hosted in a data center in Dhaka.",
+      "SwiftCargo’s board meets on 15 Dec 2026.",
+      "Tanvir said a post-approval pilot would likely be at one hub, probably Chattogram."
+    ],
+    "internal_only_info": [
+      "Internal notes identify Tanvir as the champion and the CTO as the decision maker.",
+      "A free 30-day, one-hub pilot has sales-manager approval; this offer has not been recorded as communicated to Tanvir."
+    ],
+    "things_to_avoid": [
+      "Do not imply the API documentation or security overview has already been sent.",
+      "Do not present the free 30-day pilot as an offer already made to Tanvir.",
+      "Do not state that the board has approved the purchase or pilot."
+    ],
+    "recommended_email_angle": "Lead with the overdue API documentation and security overview, clearly addressing the webhook capability and Dhaka hosting discussed in the demo. Help Tanvir prepare for the 15 Dec board meeting with concise, shareable material, and ask whether he and the CTO would find a short follow-up useful to review the board case and the potential Chattogram pilot."
+  },
+  "generated_email": {
+    "subject": "Materials for Your 15 December Board Meeting",
+    "greeting": "Dear Tanvir Hasan,",
+    "body": "Following your LinkedIn message on 27 November about sharing the demo recording with your CTO, I’m sending the API documentation and security overview we discussed. Apologies for the delay. I hope these materials will give you both a clear basis for reviewing the fit ahead of SwiftCargo’s board meeting on 15 December.\n\nThe API documentation is intended to help you assess how ticket updates could be pushed into your existing tracking system, including the webhook approach you raised. I’ve also attached our security overview [attach file], which covers data handling and hosting. As discussed in the demo, data is hosted in a data center in Dhaka. [Attach API documentation.]\n\nFor the board case, the operational need you described is concrete: dispatchers handle about 600 calls a day, and the team liked the dispatch view. The demo covered call center integration and the open API, so the attached materials can support a practical discussion of how those capabilities may address call logging and ticket-update workflows.\n\nIf the board approves moving ahead, you mentioned a possible one-hub pilot, probably in Chattogram. That could give the team a focused way to evaluate the workflow before considering a wider rollout.",
+    "call_to_action": "Would a short review with you and your CTO before 15 December be useful? If so, please share a time that works for you both.",
+    "closing": "Best regards,",
+    "signature": "Mahdi Islam\nAccount Executive | iHelp CRM\n+880 1700 000001 | mahdi@ihelpcrm.com\nwww.ihelpcrm.com",
+    "full_email": "Dear Tanvir Hasan,\n\nFollowing your LinkedIn message on 27 November about sharing the demo recording with your CTO, I’m sending the API documentation and security overview we discussed. Apologies for the delay. I hope these materials will give you both a clear basis for reviewing the fit ahead of SwiftCargo’s board meeting on 15 December.\n\nThe API documentation is intended to help you assess how ticket updates could be pushed into your existing tracking system, including the webhook approach you raised. I’ve also attached our security overview [attach file], which covers data handling and hosting. As discussed in the demo, data is hosted in a data center in Dhaka. [Attach API documentation.]\n\nFor the board case, the operational need you described is concrete: dispatchers handle about 600 calls a day, and the team liked the dispatch view. The demo covered call center integration and the open API, so the attached materials can support a practical discussion of how those capabilities may address call logging and ticket-update workflows.\n\nIf the board approves moving ahead, you mentioned a possible one-hub pilot, probably in Chattogram. That could give the team a focused way to evaluate the workflow before considering a wider rollout.\n\nWould a short review with you and your CTO before 15 December be useful? If so, please share a time that works for you both.\n\nBest regards,\nMahdi Islam\nAccount Executive | iHelp CRM\n+880 1700 000001 | mahdi@ihelpcrm.com\nwww.ihelpcrm.com",
+    "crm_points_used": [
+      "Tanvir shared the demo recording with the CTO on 27 November.",
+      "API documentation and a security overview were promised but not yet sent.",
+      "The API fit, possible webhook ticket updates, and data hosting are important to Tanvir.",
+      "Data is hosted in a data center in Dhaka.",
+      "SwiftCargo dispatchers handle about 600 calls daily, and the team liked the dispatch view.",
+      "SwiftCargo's board meets on 15 December; a post-approval pilot may be at one hub, probably Chattogram."
+    ]
+  },
+  "openai_api_metadata": [
+    {
+      "token_usage": {
+        "completion_tokens": 1198,
+        "prompt_tokens": 1930,
+        "total_tokens": 3128,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 156,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 707,
+          "cached_tokens": 1220
+        }
+      },
+      "model_provider": "openai",
+      "model_name": "gpt-6-luna",
+      "system_fingerprint": null,
+      "id": "chatcmpl-EpsPzHn1fxl4TZ0tHnz2vodyhtTN7",
+      "service_tier": "default",
+      "finish_reason": "stop",
+      "logprobs": null,
+      "step": "LeadAnalysis"
+    },
+    {
+      "token_usage": {
+        "completion_tokens": 724,
+        "prompt_tokens": 2397,
+        "total_tokens": 3121,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 269,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 919,
+          "cached_tokens": 1475
+        }
+      },
+      "model_provider": "openai",
+      "model_name": "gpt-6-luna",
+      "system_fingerprint": null,
+      "id": "chatcmpl-EpsQA3TvouMsM3v2Y7NjTecqvlxhO",
+      "service_tier": "default",
+      "finish_reason": "stop",
+      "logprobs": null,
+      "step": "EmailDraft"
+    },
+    {
+      "token_usage": {
+        "completion_tokens": 517,
+        "prompt_tokens": 2634,
+        "total_tokens": 3151,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 411,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 1329,
+          "cached_tokens": 1302
+        }
+      },
+      "model_provider": "openai",
+      "model_name": "gpt-6-luna",
+      "system_fingerprint": null,
+      "id": "chatcmpl-EpsQGknBPBmpQkOnfkCe69AzfsCAD",
+      "service_tier": "default",
+      "finish_reason": "stop",
+      "logprobs": null,
+      "step": "EmailEvaluation"
+    }
+  ]
+}

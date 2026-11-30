@@ -1,0 +1,147 @@
+{
+  "status": "success",
+  "email_type": "customized",
+  "evaluation": "approved",
+  "evaluation_score": 8,
+  "evaluation_feedback": "Issues:\n- The call to action does not ask Imran for a specific next step beyond whether he is open to a demo.\n\nHow to fix:\nReplace “Would you be open to a short demo next week?” with a low-effort scheduling ask, such as “Could you share a couple of times that work for a short demo next week?”",
+  "evaluation_attempts": 1,
+  "previous_email_summary": "On 12 May 2026, Imran said Urban Nest Properties chose another vendor mainly because of cost and suggested staying in touch.",
+  "previous_call_summary": "In the 20 April demo, Imran said agents needed a proper mobile app and that site-visit scheduling caused weekly double bookings. Mahdi said iHelp’s agent app works offline and syncs when agents are back online.",
+  "previous_message_summary": "On 26 November 2026, Imran said the other system’s mobile app was not working for his agents and asked whether iHelp’s agent app is still offline-capable.",
+  "previous_tasks_summary": "No task history.",
+  "previous_followups_summary": "The follow-up to reply to Imran’s LinkedIn message is open and was due 28 November 2026; it is overdue.",
+  "previous_notes_summary": "Internal notes say iHelp released a site-visit calendar with double-booking checks in September 2026 and can migrate the other CRM’s data free of charge. Do not criticize the competitor by name.",
+  "lead_analysis": {
+    "email_summary": "On 12 May 2026, Imran said Urban Nest Properties chose another vendor mainly because of cost and suggested staying in touch.",
+    "call_summary": "In the 20 April demo, Imran said agents needed a proper mobile app and that site-visit scheduling caused weekly double bookings. Mahdi said iHelp’s agent app works offline and syncs when agents are back online.",
+    "message_summary": "On 26 November 2026, Imran said the other system’s mobile app was not working for his agents and asked whether iHelp’s agent app is still offline-capable.",
+    "task_summary": "No task history.",
+    "followup_summary": "The follow-up to reply to Imran’s LinkedIn message is open and was due 28 November 2026; it is overdue.",
+    "notes_summary": "Internal notes say iHelp released a site-visit calendar with double-booking checks in September 2026 and can migrate the other CRM’s data free of charge. Do not criticize the competitor by name.",
+    "interaction_timeline": "During the April demo, Imran raised the need for an offline-capable agent app and fewer site-visit double bookings. In May, he said Urban Nest chose another vendor mainly because of cost. On 26 November, he reopened the conversation by reporting problems with that vendor’s mobile app and asking whether iHelp’s app remains offline-capable.",
+    "last_interaction": "LinkedIn message from Imran on 26 November 2026: he said the other CRM’s mobile app was not working for his agents and asked about iHelp’s offline capability.",
+    "relationship_stage": "gone cold",
+    "lead_sentiment": "Receptive to reconsidering iHelp: Imran initiated contact about a specific problem with the other system, though price was the reason he left.",
+    "needs_and_pain_points": [
+      "An agent mobile app that works offline.",
+      "Reliable site-visit scheduling that prevents double bookings."
+    ],
+    "objections_or_concerns": [
+      "Cost was the main reason Urban Nest chose another vendor in May 2026."
+    ],
+    "commitments_owed_to_lead": [
+      "Reply to Imran’s LinkedIn question about offline capability; the follow-up is overdue (due 28 November 2026)."
+    ],
+    "commitments_owed_by_lead": [],
+    "key_facts": [
+      "Imran Kabir is Managing Director of Urban Nest Properties.",
+      "Urban Nest Properties is in real estate.",
+      "Imran asked on 26 November 2026 whether iHelp’s agent app is still offline-capable.",
+      "Mahdi said during the 20 April 2026 demo that the app works offline and syncs when agents reconnect.",
+      "Site-visit double bookings were happening every week, according to Imran during the demo.",
+      "iHelp released a site-visit calendar with double-booking checks in September 2026.",
+      "Internal notes state that iHelp can migrate data from the other CRM free of charge."
+    ],
+    "internal_only_info": [],
+    "things_to_avoid": [
+      "Do not criticize the competitor by name.",
+      "Do not treat the earlier loss on price as resolved or assume the new features have changed his budget."
+    ],
+    "recommended_email_angle": "Reply directly and clearly confirm the app’s offline capability, consistent with Mahdi’s earlier explanation that it syncs when agents are back online. Then briefly connect the newer double-booking check and free data migration to Imran’s known pain points, without criticizing the other provider; invite a short conversation or demo to see whether iHelp is now a better fit."
+  },
+  "generated_email": {
+    "subject": "Offline App and Site-Visit Scheduling",
+    "greeting": "Hi Imran,",
+    "body": "Following your LinkedIn message on 26 November, yes—iHelp’s agent app works offline and syncs when agents reconnect, as we discussed during the demo.\n\nSince then, we’ve also released a site-visit calendar with double-booking checks, addressing the scheduling issue you described. We can also migrate your data from your current CRM free of charge. I understand cost was a key reason Urban Nest chose another system, so I’d be glad to show you what’s changed and explore whether iHelp is now a better fit for your needs.",
+    "call_to_action": "Would you be open to a short demo next week?",
+    "closing": "Best regards,",
+    "signature": "Mahdi Islam\nAccount Executive | iHelp CRM\n+880 1700 000001 | mahdi@ihelpcrm.com\nwww.ihelpcrm.com",
+    "full_email": "Hi Imran,\n\nFollowing your LinkedIn message on 26 November, yes—iHelp’s agent app works offline and syncs when agents reconnect, as we discussed during the demo.\n\nSince then, we’ve also released a site-visit calendar with double-booking checks, addressing the scheduling issue you described. We can also migrate your data from your current CRM free of charge. I understand cost was a key reason Urban Nest chose another system, so I’d be glad to show you what’s changed and explore whether iHelp is now a better fit for your needs.\n\nWould you be open to a short demo next week?\n\nBest regards,\nMahdi Islam\nAccount Executive | iHelp CRM\n+880 1700 000001 | mahdi@ihelpcrm.com\nwww.ihelpcrm.com",
+    "crm_points_used": [
+      "Imran asked on 26 November whether iHelp’s agent app remains offline-capable; it works offline and syncs on reconnect.",
+      "iHelp released a site-visit calendar with double-booking checks in September 2026.",
+      "iHelp can migrate data from the other CRM free of charge.",
+      "Cost was the main reason Urban Nest chose another vendor."
+    ]
+  },
+  "openai_api_metadata": [
+    {
+      "token_usage": {
+        "completion_tokens": 956,
+        "prompt_tokens": 1726,
+        "total_tokens": 2682,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 167,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 503,
+          "cached_tokens": 1220
+        }
+      },
+      "model_provider": "openai",
+      "model_name": "gpt-6-luna",
+      "system_fingerprint": null,
+      "id": "chatcmpl-EpsHPvMJJ5faKlS8HWmY6vQSFdbNR",
+      "service_tier": "default",
+      "finish_reason": "stop",
+      "logprobs": null,
+      "step": "LeadAnalysis"
+    },
+    {
+      "token_usage": {
+        "completion_tokens": 238,
+        "prompt_tokens": 2259,
+        "total_tokens": 2497,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 781,
+          "cached_tokens": 1475
+        }
+      },
+      "model_provider": "openai",
+      "model_name": "gpt-6-luna",
+      "system_fingerprint": null,
+      "id": "chatcmpl-EpsHY6YV7hzlDvl7wmXulA9CujFr4",
+      "service_tier": "default",
+      "finish_reason": "stop",
+      "logprobs": null,
+      "step": "EmailDraft"
+    },
+    {
+      "token_usage": {
+        "completion_tokens": 696,
+        "prompt_tokens": 2318,
+        "total_tokens": 3014,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 597,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 1013,
+          "cached_tokens": 1302
+        }
+      },
+      "model_provider": "openai",
+      "model_name": "gpt-6-luna",
+      "system_fingerprint": null,
+      "id": "chatcmpl-EpsHbI4p9LzDRXDtL2w3Mm5jC1DrX",
+      "service_tier": "default",
+      "finish_reason": "stop",
+      "logprobs": null,
+      "step": "EmailEvaluation"
+    }
+  ]
+}

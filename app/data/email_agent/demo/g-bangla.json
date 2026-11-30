@@ -1,0 +1,82 @@
+{
+  "status": "success",
+  "email_type": "general",
+  "evaluation": "approved",
+  "evaluation_score": 8,
+  "evaluation_feedback": "Issues:\n- The draft is substantially shorter than the requested 60–120 words.\n\nHow to fix:\nExpand the email to roughly 60–120 words while staying within the supplied facts—for example, add a brief sentence welcoming him to contact you if he has questions about the brochure. Keep the thank-you and attachment message as the focus.",
+  "evaluation_attempts": 1,
+  "previous_email_summary": "",
+  "previous_call_summary": "",
+  "previous_message_summary": "",
+  "previous_tasks_summary": "",
+  "previous_followups_summary": "",
+  "previous_notes_summary": "",
+  "lead_analysis": {},
+  "generated_email": {
+    "subject": "ঢাকা রিয়েল এস্টেট এক্সপোর ব্রোশিওর",
+    "greeting": "প্রিয় ইমরান কবির,",
+    "body": "গতকাল ঢাকায় রিয়েল এস্টেট এক্সপোতে আমাদের স্টলে আসার জন্য আপনাকে ধন্যবাদ। আপনার অনুরোধ করা ব্রোশিওরটি সংযুক্ত করেছি।",
+    "call_to_action": "",
+    "closing": "শুভেচ্ছান্তে,",
+    "signature": "Mahdi Islam\nAccount Executive | iHelp CRM\n+880 1700 000001 | mahdi@ihelpcrm.com\nwww.ihelpcrm.com",
+    "full_email": "প্রিয় ইমরান কবির,\n\nগতকাল ঢাকায় রিয়েল এস্টেট এক্সপোতে আমাদের স্টলে আসার জন্য আপনাকে ধন্যবাদ। আপনার অনুরোধ করা ব্রোশিওরটি সংযুক্ত করেছি।\n\nশুভেচ্ছান্তে,\nMahdi Islam\nAccount Executive | iHelp CRM\n+880 1700 000001 | mahdi@ihelpcrm.com\nwww.ihelpcrm.com",
+    "crm_points_used": [
+      "গতকাল ঢাকায় রিয়েল এস্টেট এক্সপোতে প্রাপকের আমাদের স্টলে আসা",
+      "প্রাপকের অনুরোধ করা ব্রোশিওর সংযুক্ত করা হয়েছে"
+    ]
+  },
+  "openai_api_metadata": [
+    {
+      "token_usage": {
+        "completion_tokens": 148,
+        "prompt_tokens": 1317,
+        "total_tokens": 1465,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 211,
+          "cached_tokens": 1103
+        }
+      },
+      "model_provider": "openai",
+      "model_name": "gpt-6-luna",
+      "system_fingerprint": null,
+      "id": "chatcmpl-EpsF3T2tPmHmx4BXzS6RUjVyUnM3D",
+      "service_tier": "default",
+      "finish_reason": "stop",
+      "logprobs": null,
+      "step": "EmailDraft"
+    },
+    {
+      "token_usage": {
+        "completion_tokens": 603,
+        "prompt_tokens": 1655,
+        "total_tokens": 2258,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 512,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 350,
+          "cached_tokens": 1302
+        }
+      },
+      "model_provider": "openai",
+      "model_name": "gpt-6-luna",
+      "system_fingerprint": null,
+      "id": "chatcmpl-EpsF5k7GEENTiYcprTdLssOcVKMj9",
+      "service_tier": "default",
+      "finish_reason": "stop",
+      "logprobs": null,
+      "step": "EmailEvaluation"
+    }
+  ]
+}

@@ -377,10 +377,77 @@ class CrmPlannerRun(RunMixin, Base):
         return {"title": title, "subtitle": cut(self.daily_summary or self.plan_date, 160), "tags": tags, "icon": "calendar"}
 
 
+# =====================================================================
+# AI Email Agent  (one row = one generated email; params.body is the request sent)
+# =====================================================================
+class EmailAgentRun(RunMixin, Base):
+    __tablename__ = "email_agent_runs"
+    __table_args__ = {"comment": "AI Email Agent results (one row per generated email)",
+                      "mysql_charset": "utf8mb4", "mysql_collate": "utf8mb4_unicode_ci"}
+
+    # request
+    email_type: Mapped[str | None] = mapped_column(String(12), index=True, comment="general | customized")
+    lead_ref: Mapped[str | None] = mapped_column(String(40), comment="demo lead id or 'custom'")
+    recipient: Mapped[str | None] = mapped_column(String(150), index=True)
+    company: Mapped[str | None] = mapped_column(String(150))
+    contact_email: Mapped[str | None] = mapped_column(String(255))
+    language: Mapped[str | None] = mapped_column(String(40))
+    tone: Mapped[str | None] = mapped_column(String(60))
+    length: Mapped[str | None] = mapped_column(String(12))
+    prompt: Mapped[str | None] = mapped_column(Text)
+    # response highlights
+    subject: Mapped[str | None] = mapped_column(String(300))
+    evaluation: Mapped[str | None] = mapped_column(String(40))
+    evaluation_score: Mapped[int | None] = mapped_column(Integer)
+    evaluation_attempts: Mapped[int | None] = mapped_column(Integer)
+    total_tokens: Mapped[int | None] = mapped_column(Integer)
+    full_email: Mapped[str | None] = mapped_column(Text, comment="generated email text, for search")
+
+    search_columns = ("recipient", "company", "contact_email", "subject", "prompt", "full_email", "email_type")
+
+    @classmethod
+    def extract(cls, params: dict, data: dict) -> dict:
+        body = params.get("body") if isinstance(params.get("body"), dict) else {}
+        lead = body.get("lead_infos") if isinstance(body.get("lead_infos"), dict) else {}
+        email = data.get("generated_email") if isinstance(data.get("generated_email"), dict) else {}
+        num = lambda v: v if isinstance(v, int) and not isinstance(v, bool) else None  # noqa: E731
+        tokens = [num((m.get("token_usage") or {}).get("total_tokens"))
+                  for m in data.get("openai_api_metadata") or [] if isinstance(m, dict)]
+        return {
+            "email_type": cut(body.get("email_type"), 12),
+            "lead_ref": cut(params.get("lead"), 40),
+            "recipient": cut(lead.get("email_receiver"), 150),
+            "company": cut(lead.get("company"), 150),
+            "contact_email": cut(lead.get("contact_email"), 255),
+            "language": cut(body.get("language"), 40),
+            "tone": cut(body.get("email_tone"), 60),
+            "length": cut(body.get("email_length"), 12),
+            "prompt": body.get("email_prompt") or None,
+            "subject": cut(email.get("subject"), 300),
+            "evaluation": cut(data.get("evaluation"), 40),
+            "evaluation_score": num(data.get("evaluation_score")),
+            "evaluation_attempts": num(data.get("evaluation_attempts")),
+            "total_tokens": sum(t for t in tokens if t) or None,
+            "full_email": email.get("full_email") or None,
+        }
+
+    def card(self) -> dict:
+        tags = [{"text": "Customized" if self.email_type == "customized" else "General",
+                 "tone": "blue" if self.email_type == "customized" else ""}]
+        if self.evaluation_score is not None:
+            tags.append({"text": f"{self.evaluation_score}/10",
+                         "tone": "green" if self.evaluation_score >= 8 else "amber" if self.evaluation_score >= 6 else "red"})
+        if self.language and self.language.lower() != "english":
+            tags.append({"text": self.language, "tone": ""})
+        title = " · ".join(filter(None, [self.recipient, self.company])) or f"Email #{self.id}"
+        return {"title": title, "subtitle": cut(self.subject or self.prompt, 160), "tags": tags, "icon": "mail"}
+
+
 # feature slug -> table model. Features not listed here aren't saved yet.
 HISTORY_MODELS: dict[str, type[RunMixin]] = {
     "call-recording-analysis": CallAnalysisRun,
     "call-transcription": TranscriptionRun,
     "lead-finder": LeadFinderRun,
     "crm-ai-planner": CrmPlannerRun,
+    "email-agent": EmailAgentRun,
 }

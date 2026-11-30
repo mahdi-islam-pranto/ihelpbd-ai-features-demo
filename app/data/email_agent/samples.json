@@ -1,0 +1,288 @@
+{
+  "_about": "Demo CRM for the AI Email Agent. Each lead holds the CRM fields sent to POST /crm/generate-email (lead_infos, lead_details, previous_*). Keys starting with '_' are display-only and never sent.",
+  "today": "2026-11-30",
+  "sender": {
+    "name": "Mahdi Islam",
+    "title": "Account Executive",
+    "company": "iHelp CRM",
+    "email": "mahdi@ihelpcrm.com",
+    "phone": "+880 1700 000001",
+    "website": "www.ihelpcrm.com"
+  },
+  "leads": [
+    {
+      "id": "rafiq",
+      "_accent": "amber",
+      "_headline": "Went quiet after the proposal",
+      "lead_infos": {
+        "email_receiver": "Rafiq Chowdhury",
+        "company": "GreenLeaf Retail",
+        "contact_email": "rafiq.c@greenleafretail.com",
+        "designation": "Head of Sales"
+      },
+      "lead_details": {
+        "lead_status": "Cold",
+        "stage": "Proposal sent",
+        "deal_value": "BDT 450,000 / year",
+        "industry": "Retail",
+        "source": "Website demo request",
+        "products_of_interest": ["Lead management", "WhatsApp integration"]
+      },
+      "previous_emails": [
+        {"date": "2026-10-08", "from": "Mahdi", "subject": "Proposal: iHelp CRM for GreenLeaf Retail", "body": "Hi Rafiq, as promised, please find attached our proposal covering lead management and WhatsApp integration for your 12 store managers."},
+        {"date": "2026-10-22", "from": "Mahdi", "subject": "Quick check-in on the proposal", "body": "Hi Rafiq, just checking whether you had a chance to review the proposal."}
+      ],
+      "previous_call_transcripts": [
+        {"date": "2026-10-03", "type": "Discovery call", "transcript": "Rafiq: Our store managers track leads in Excel and we lose a lot of walk-in inquiries.\nMahdi: How do customers usually reach you?\nRafiq: Mostly WhatsApp. That's the key thing for us.\nRafiq: We'd want to start before the Eid season in March.\nMahdi: Understood, I'll put together a proposal this week."}
+      ],
+      "previous_messages": [
+        {"date": "2026-10-25", "channel": "WhatsApp", "from": "Rafiq", "text": "Sorry Mahdi, busy with year-end targets. Will look at it soon."}
+      ],
+      "previous_tasks": [
+        {"title": "Send proposal to GreenLeaf", "status": "completed", "due": "2026-10-08"}
+      ],
+      "previous_followups": [
+        {"title": "Follow up on proposal decision", "status": "overdue", "due": "2026-11-10"}
+      ],
+      "previous_notes": [
+        "Competitor (another CRM vendor) also pitched them. Rafiq is price-sensitive; we can offer up to 10% discount if needed - do not mention unless asked."
+      ]
+    },
+    {
+      "id": "tanvir",
+      "_accent": "green",
+      "_headline": "Hot after last week's demo",
+      "lead_infos": {
+        "email_receiver": "Tanvir Hasan",
+        "company": "SwiftCargo Logistics",
+        "contact_email": "tanvir.hasan@swiftcargo.com.bd",
+        "designation": "IT Director"
+      },
+      "lead_details": {
+        "lead_status": "Hot",
+        "stage": "Demo done",
+        "deal_value": "BDT 960,000 / year",
+        "industry": "Logistics",
+        "source": "Referral (Delta Foods)",
+        "team_size": "40 dispatch and sales users",
+        "products_of_interest": ["Call center integration", "Open API", "Ticketing"]
+      },
+      "previous_emails": [
+        {"date": "2026-11-18", "from": "Mahdi", "subject": "Demo confirmed: Wednesday 25 Nov, 11:00", "body": "Hi Tanvir, confirming our demo on Wednesday 25 November at 11:00. I'll show the call center integration and the open API."},
+        {"date": "2026-11-26", "from": "Tanvir", "subject": "Re: Thanks for the demo", "body": "Thanks Mahdi, the team liked the dispatch view. Please send the API documentation and something on data security. Our board meets on 15 December."}
+      ],
+      "previous_call_transcripts": [
+        {"date": "2026-11-25", "type": "Product demo", "transcript": "Tanvir: Our dispatchers take about 600 calls a day and nothing is logged against the shipment.\nMahdi: With the call center integration every call is logged on the customer and shipment automatically.\nTanvir: Good. We have our own tracking system, so the API matters a lot. Can it push ticket updates to our system?\nMahdi: Yes, through webhooks. I'll send you the API documentation.\nTanvir: Also, where is the data hosted? Our clients ask about this.\nMahdi: In a data center in Dhaka. I'll share our security overview.\nTanvir: If the board approves on the 15th, we'd like a pilot with one hub, probably Chattogram."}
+      ],
+      "previous_messages": [
+        {"date": "2026-11-27", "channel": "LinkedIn", "from": "Tanvir", "text": "Shared your demo recording with our CTO, she may join the next call."}
+      ],
+      "previous_tasks": [
+        {"title": "Run product demo for SwiftCargo", "status": "completed", "due": "2026-11-25"},
+        {"title": "Send API docs + security overview to Tanvir", "status": "pending", "due": "2026-11-28"}
+      ],
+      "previous_followups": [
+        {"title": "Propose Chattogram hub pilot", "status": "open", "due": "2026-12-02"}
+      ],
+      "previous_notes": [
+        "Referred by Nadia Rahman (Delta Foods). Decision maker is the CTO; Tanvir is the champion. Board meeting 15 Dec decides the budget.",
+        "Pilot can be free for 30 days for one hub - approved by sales manager."
+      ]
+    },
+    {
+      "id": "farhana",
+      "_accent": "violet",
+      "_headline": "Budget objection in negotiation",
+      "lead_infos": {
+        "email_receiver": "Farhana Akter",
+        "company": "BrightPath Academy",
+        "contact_email": "farhana.akter@brightpath.edu.bd",
+        "designation": "Head of Admissions"
+      },
+      "lead_details": {
+        "lead_status": "Warm",
+        "stage": "Negotiation",
+        "deal_value": "BDT 380,000 / year",
+        "industry": "Education",
+        "source": "Facebook ad",
+        "products_of_interest": ["Admission inquiry tracking", "SMS campaigns", "Counselor dashboard"]
+      },
+      "previous_emails": [
+        {"date": "2026-11-12", "from": "Mahdi", "subject": "Quotation: iHelp CRM for BrightPath Academy", "body": "Hi Farhana, please find the quotation for 15 counselor seats with SMS campaigns, billed annually at BDT 380,000."},
+        {"date": "2026-11-20", "from": "Farhana", "subject": "Re: Quotation", "body": "Thank you. The features are what we need but the annual amount is above what we approved for this year. Is there any flexibility?"}
+      ],
+      "previous_call_transcripts": [
+        {"date": "2026-11-05", "type": "Discovery call", "transcript": "Farhana: During admission season we get 300 inquiries a day from Facebook and phone, and counselors forget to call back.\nMahdi: How do you track them now?\nFarhana: Google Sheets, one per counselor. Nobody knows the full picture.\nFarhana: Admission season starts on 10 January, we must be ready before that.\nMahdi: Then we should plan onboarding in the third week of December."},
+        {"date": "2026-11-24", "type": "Negotiation call", "transcript": "Farhana: Paying the full year upfront is the real problem for us, not the price itself.\nMahdi: Understood. Let me check what payment options I can offer.\nFarhana: If we can sort this out, I can get the principal's sign-off this week."}
+      ],
+      "previous_messages": [
+        {"date": "2026-11-27", "channel": "SMS", "from": "Farhana", "text": "Any update on the payment options? Principal is in office until Thursday."}
+      ],
+      "previous_tasks": [
+        {"title": "Send quotation to BrightPath", "status": "completed", "due": "2026-11-12"},
+        {"title": "Get approval for quarterly billing", "status": "completed", "due": "2026-11-26"}
+      ],
+      "previous_followups": [
+        {"title": "Reply to Farhana with payment options", "status": "due today", "due": "2026-11-30"}
+      ],
+      "previous_notes": [
+        "Finance approved quarterly billing: 4 x BDT 95,000, same yearly total. No discount on the price.",
+        "Onboarding slot reserved for 16-18 December."
+      ]
+    },
+    {
+      "id": "nadia",
+      "_accent": "blue",
+      "_headline": "Customer, renewal due in January",
+      "lead_infos": {
+        "email_receiver": "Nadia Rahman",
+        "company": "Delta Foods Ltd.",
+        "contact_email": "nadia.rahman@deltafoods.com",
+        "designation": "Operations Manager"
+      },
+      "lead_details": {
+        "lead_status": "Customer",
+        "stage": "Renewal",
+        "deal_value": "BDT 1,200,000 / year",
+        "industry": "Food & Beverage",
+        "customer_since": "2025-01-15",
+        "renewal_date": "2027-01-15",
+        "products_in_use": ["Sales CRM (35 seats)", "SMS gateway", "Support ticketing"]
+      },
+      "previous_emails": [
+        {"date": "2026-10-14", "from": "Nadia", "subject": "SMS delivery delays", "body": "Hi Mahdi, our order confirmation SMS are arriving 20-30 minutes late since yesterday. Customers are calling to check. Please look into it urgently."},
+        {"date": "2026-10-15", "from": "Mahdi", "subject": "Re: SMS delivery delays - resolved", "body": "Hi Nadia, the delay was caused by an operator route issue. It was fixed this morning and delivery is back under 10 seconds. Sorry for the trouble."},
+        {"date": "2026-11-20", "from": "Nadia", "subject": "New branch", "body": "We are opening the Chattogram branch in February with about 15 sales staff. Can they be added to our account?"}
+      ],
+      "previous_call_transcripts": [
+        {"date": "2026-11-21", "type": "Account review", "transcript": "Nadia: Overall the team is happy, the order pipeline view saved us a lot of time.\nMahdi: Glad to hear. About the Chattogram branch, do you want them on the same account?\nNadia: Yes, same account but they should only see their own region's customers.\nMahdi: We can do that with region-based access. I'll include it with the renewal offer.\nNadia: Please send it before mid-December, our budget closes then."}
+      ],
+      "previous_messages": [
+        {"date": "2026-11-22", "channel": "WhatsApp", "from": "Nadia", "text": "Also referred SwiftCargo to you, Tanvir should be in touch."}
+      ],
+      "previous_tasks": [
+        {"title": "Resolve SMS delay ticket #4471", "status": "completed", "due": "2026-10-15"}
+      ],
+      "previous_followups": [
+        {"title": "Send renewal offer incl. Chattogram seats", "status": "open", "due": "2026-12-05"}
+      ],
+      "previous_notes": [
+        "Renewal price for 50 seats: BDT 1,650,000 / year. Loyalty: 2 months free on the new 15 seats if renewed before 31 Dec.",
+        "Nadia referred SwiftCargo Logistics (Tanvir Hasan) - thank her."
+      ]
+    },
+    {
+      "id": "imran",
+      "_accent": "rose",
+      "_headline": "Lost to a competitor, now unhappy",
+      "lead_infos": {
+        "email_receiver": "Imran Kabir",
+        "company": "Urban Nest Properties",
+        "contact_email": "imran.kabir@urbannest.com.bd",
+        "designation": "Managing Director"
+      },
+      "lead_details": {
+        "lead_status": "Closed - lost",
+        "stage": "Win-back",
+        "deal_value": "BDT 600,000 / year",
+        "industry": "Real Estate",
+        "lost_reason": "Chose a cheaper CRM in May 2026",
+        "products_of_interest": ["Property inquiry management", "Site visit scheduling", "Agent mobile app"]
+      },
+      "previous_emails": [
+        {"date": "2026-05-12", "from": "Imran", "subject": "Decision", "body": "Mahdi, thanks for your time. We decided to go with another vendor mainly because of cost. Let's stay in touch."}
+      ],
+      "previous_call_transcripts": [
+        {"date": "2026-04-20", "type": "Demo", "transcript": "Imran: Our agents are on site all day, they need a proper mobile app.\nMahdi: Our agent app works offline and syncs when they're back online.\nImran: Site visit scheduling is the main headache, double bookings every week."}
+      ],
+      "previous_messages": [
+        {"date": "2026-11-26", "channel": "LinkedIn", "from": "Imran", "text": "Mahdi, honestly the other system's mobile app is not working for our agents. Is your agent app still offline-capable?"}
+      ],
+      "previous_tasks": [],
+      "previous_followups": [
+        {"title": "Reply to Imran's LinkedIn message", "status": "open", "due": "2026-11-28"}
+      ],
+      "previous_notes": [
+        "Lost on price in May. New in our offer since then: site visit calendar with double-booking check (released Sept 2026). We can migrate their data from the other CRM free of charge.",
+        "Do not criticise the competitor by name."
+      ]
+    }
+  ],
+  "general_presets": [
+    {
+      "id": "g-holiday",
+      "title": "Holiday office closure",
+      "icon": "calendar",
+      "lead": "nadia",
+      "email_prompt": "Let the client know our office is closed on 25-26 December for the holidays. Support will be by email only during that time; for urgent issues they should call our hotline.",
+      "email_tone": "friendly",
+      "email_length": "short",
+      "language": "English",
+      "additional_infos": ["Wish them happy holidays"]
+    },
+    {
+      "id": "g-webinar",
+      "title": "Webinar invitation",
+      "icon": "users",
+      "lead": "tanvir",
+      "email_prompt": "Invite him to our free webinar 'Automate customer follow-ups with WhatsApp' on Thursday 10 December at 3:00 PM (Dhaka time), 45 minutes on Zoom. Registration link: ihelpcrm.com/webinar.",
+      "email_tone": "professional",
+      "email_length": "medium",
+      "language": "English",
+      "additional_infos": ["Seats are limited to 100", "A recording will be sent to everyone who registers"]
+    },
+    {
+      "id": "g-price",
+      "title": "Price change notice",
+      "icon": "tag",
+      "lead": "farhana",
+      "email_prompt": "Inform them that from 1 January 2027 the price per user changes from BDT 900 to BDT 1,000 per month. Contracts signed before 31 December keep the current price for 12 months.",
+      "email_tone": "formal",
+      "email_length": "medium",
+      "language": "English",
+      "additional_infos": ["Explain the increase comes with the new AI features released this year"]
+    },
+    {
+      "id": "g-invoice",
+      "title": "Payment reminder",
+      "icon": "clock",
+      "lead": "nadia",
+      "email_prompt": "Polite reminder that invoice INV-2026-1142 for BDT 300,000 was due on 20 November and is still unpaid. Ask them to arrange payment or tell us if there is an issue with the invoice.",
+      "email_tone": "polite but firm",
+      "email_length": "short",
+      "language": "English",
+      "additional_infos": ["Bank transfer details are on the invoice", "Ignore this email if already paid"]
+    },
+    {
+      "id": "g-bangla",
+      "title": "Thank-you note in Bangla",
+      "icon": "globe",
+      "lead": "imran",
+      "email_prompt": "Thank him for visiting our stall at the Real Estate Expo in Dhaka yesterday and share that the brochure he asked for is attached.",
+      "email_tone": "warm",
+      "email_length": "short",
+      "language": "Bangla",
+      "additional_infos": []
+    }
+  ],
+  "custom_prompts": {
+    "rafiq": [
+      {"title": "Re-engage after proposal", "email_prompt": "Re-engage this lead who went quiet after receiving the proposal.", "email_tone": "friendly", "email_length": "short"},
+      {"title": "Offer a short call", "email_prompt": "Offer a 15-minute call to walk him through the proposal before his Eid season deadline.", "email_tone": "professional", "email_length": "short"}
+    ],
+    "tanvir": [
+      {"title": "Post-demo follow-up", "email_prompt": "Follow up after the demo: send what he asked for and propose the next step.", "email_tone": "professional", "email_length": "medium", "additional_infos": ["API documentation and security overview are attached"]},
+      {"title": "Prepare for the board", "email_prompt": "Help him make the case to his board on 15 December.", "email_tone": "professional", "email_length": "detailed"}
+    ],
+    "farhana": [
+      {"title": "Answer the budget concern", "email_prompt": "Reply to her question about payment flexibility and try to close the deal this week.", "email_tone": "friendly", "email_length": "medium"}
+    ],
+    "nadia": [
+      {"title": "Renewal + new branch offer", "email_prompt": "Send the renewal offer including the new branch seats.", "email_tone": "professional", "email_length": "medium"},
+      {"title": "Thank her for the referral", "email_prompt": "Thank her for referring SwiftCargo.", "email_tone": "warm", "email_length": "short"}
+    ],
+    "imran": [
+      {"title": "Win back the account", "email_prompt": "Reply to his message and try to win the account back.", "email_tone": "friendly", "email_length": "medium"}
+    ]
+  }
+}

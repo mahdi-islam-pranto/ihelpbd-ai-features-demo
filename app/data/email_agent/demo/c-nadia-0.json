@@ -1,0 +1,151 @@
+{
+  "status": "success",
+  "email_type": "customized",
+  "evaluation": "approved",
+  "evaluation_score": 9,
+  "evaluation_feedback": "",
+  "evaluation_attempts": 1,
+  "previous_email_summary": "Nadia reported order-confirmation SMS delays on 14 Oct; Mahdi replied on 15 Oct that the operator route issue was fixed and delivery was back under 10 seconds. On 20 Nov, Nadia asked whether about 15 Chattogram branch sales staff could be added to the account.",
+  "previous_call_summary": "In the 21 Nov account review, Nadia said the team was happy and the order pipeline view saved time. She confirmed the branch should use the same account, with access limited to its own region's customers. Mahdi said he would include region-based access with the renewal offer. Nadia asked to receive the offer before mid-December because the budget closes then.",
+  "previous_message_summary": "On 22 Nov, Nadia said she had referred SwiftCargo to iHelp CRM and that Tanvir should be in touch.",
+  "previous_tasks_summary": "SMS delay ticket #4471 is completed; the 15 Oct email says the issue was fixed. The renewal offer including Chattogram seats remains open.",
+  "previous_followups_summary": "Open: send the renewal offer including Chattogram seats, due 5 Dec 2026. Nadia requested it before mid-December for her budget close.",
+  "previous_notes_summary": "Internal note lists a renewal price of BDT 1,650,000/year for 50 seats and two free months on the new 15 seats if renewed before 31 Dec. Another note says to thank Nadia for the SwiftCargo referral.",
+  "lead_analysis": {
+    "email_summary": "Nadia reported order-confirmation SMS delays on 14 Oct; Mahdi replied on 15 Oct that the operator route issue was fixed and delivery was back under 10 seconds. On 20 Nov, Nadia asked whether about 15 Chattogram branch sales staff could be added to the account.",
+    "call_summary": "In the 21 Nov account review, Nadia said the team was happy and the order pipeline view saved time. She confirmed the branch should use the same account, with access limited to its own region's customers. Mahdi said he would include region-based access with the renewal offer. Nadia asked to receive the offer before mid-December because the budget closes then.",
+    "message_summary": "On 22 Nov, Nadia said she had referred SwiftCargo to iHelp CRM and that Tanvir should be in touch.",
+    "task_summary": "SMS delay ticket #4471 is completed; the 15 Oct email says the issue was fixed. The renewal offer including Chattogram seats remains open.",
+    "followup_summary": "Open: send the renewal offer including Chattogram seats, due 5 Dec 2026. Nadia requested it before mid-December for her budget close.",
+    "notes_summary": "Internal note lists a renewal price of BDT 1,650,000/year for 50 seats and two free months on the new 15 seats if renewed before 31 Dec. Another note says to thank Nadia for the SwiftCargo referral.",
+    "interaction_timeline": "Nadia reported SMS delivery delays in October, and Mahdi reported them resolved the next day. On 20 Nov, Nadia asked about adding around 15 sales staff for the Chattogram branch opening in February. In the 21 Nov review, she confirmed same-account regional access and requested the renewal offer before mid-December; on 22 Nov, she mentioned referring SwiftCargo.",
+    "last_interaction": "WhatsApp, 22 Nov 2026: Nadia said she had referred SwiftCargo to iHelp CRM.",
+    "relationship_stage": "customer",
+    "lead_sentiment": "Positive about the service and engaged in renewal planning; she praised the order pipeline view and is seeking expanded seats for the new branch.",
+    "needs_and_pain_points": [
+      "Add about 15 sales staff for the Chattogram branch opening in February.",
+      "Keep the branch on the same account while restricting staff to their own region's customers.",
+      "Receive the renewal offer before the mid-December budget close."
+    ],
+    "objections_or_concerns": [],
+    "commitments_owed_to_lead": [
+      "Send the renewal offer with Chattogram seats and region-based access; open, due 5 Dec 2026."
+    ],
+    "commitments_owed_by_lead": [],
+    "key_facts": [
+      "Nadia Rahman is Operations Manager at Delta Foods Ltd.",
+      "Delta Foods has been a customer since 15 Jan 2025; renewal date is 15 Jan 2027.",
+      "Products in use: Sales CRM (35 seats), SMS gateway, and support ticketing.",
+      "Nadia expects the Chattogram branch to open in February with about 15 sales staff.",
+      "Nadia confirmed the branch should use the same account with region-based customer access.",
+      "Nadia requested the offer before mid-December because the budget closes then.",
+      "The account review was on 21 Nov 2026."
+    ],
+    "internal_only_info": [
+      "Internal note lists BDT 1,650,000/year for 50 seats and two free months on the new 15 seats if renewed before 31 Dec; confirm these terms before presenting them as an offer."
+    ],
+    "things_to_avoid": [
+      "Do not imply the branch needs a separate account; Nadia requested the same account.",
+      "Do not overlook the regional access restriction.",
+      "Do not state unverified pricing or promotional terms as final."
+    ],
+    "recommended_email_angle": "Lead with the renewal offer covering the existing account and the approximately 15 Chattogram seats, explicitly including region-based access as discussed. Share confirmed pricing and any applicable offer terms, and make clear next steps while sending it ahead of her mid-December budget close; briefly thank her for the SwiftCargo referral if appropriate."
+  },
+  "generated_email": {
+    "subject": "Delta Foods Renewal Offer and Chattogram Seats",
+    "greeting": "Dear Nadia Rahman,",
+    "body": "Following our 21 November account review, I’ve attached the renewal offer for Delta Foods [attach file]. It covers your existing account and approximately 15 additional Sales CRM seats for the Chattogram branch, planned to open in February, with staff access restricted to customers in their own region, as requested.\n\nThe offer sets out the renewal pricing and applicable terms for your review: [price and terms]. Your current renewal date is 15 January 2027, and I’m sharing this ahead of your mid-December budget close. Thank you as well for referring SwiftCargo to us.",
+    "call_to_action": "Please review the attached offer and let me know if you’d like any changes before your budget close.",
+    "closing": "Kind regards,",
+    "signature": "Mahdi Islam\nAccount Executive | iHelp CRM\n+880 1700 000001 | mahdi@ihelpcrm.com\nwww.ihelpcrm.com",
+    "full_email": "Dear Nadia Rahman,\n\nFollowing our 21 November account review, I’ve attached the renewal offer for Delta Foods [attach file]. It covers your existing account and approximately 15 additional Sales CRM seats for the Chattogram branch, planned to open in February, with staff access restricted to customers in their own region, as requested.\n\nThe offer sets out the renewal pricing and applicable terms for your review: [price and terms]. Your current renewal date is 15 January 2027, and I’m sharing this ahead of your mid-December budget close. Thank you as well for referring SwiftCargo to us.\n\nPlease review the attached offer and let me know if you’d like any changes before your budget close.\n\nKind regards,\nMahdi Islam\nAccount Executive | iHelp CRM\n+880 1700 000001 | mahdi@ihelpcrm.com\nwww.ihelpcrm.com",
+    "crm_points_used": [
+      "The 21 November account review covered the renewal.",
+      "Nadia requested approximately 15 additional Chattogram sales seats for a February branch opening.",
+      "Nadia requested the same account with region-based customer access.",
+      "Nadia requested the renewal offer before the mid-December budget close.",
+      "The renewal date is 15 January 2027.",
+      "Nadia referred SwiftCargo on 22 November."
+    ]
+  },
+  "openai_api_metadata": [
+    {
+      "token_usage": {
+        "completion_tokens": 907,
+        "prompt_tokens": 1911,
+        "total_tokens": 2818,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 688,
+          "cached_tokens": 1220
+        }
+      },
+      "model_provider": "openai",
+      "model_name": "gpt-6-luna",
+      "system_fingerprint": null,
+      "id": "chatcmpl-EpsGHGS2fRALpvUWPVJBI635ee7hx",
+      "service_tier": "default",
+      "finish_reason": "stop",
+      "logprobs": null,
+      "step": "LeadAnalysis"
+    },
+    {
+      "token_usage": {
+        "completion_tokens": 591,
+        "prompt_tokens": 2296,
+        "total_tokens": 2887,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 293,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 818,
+          "cached_tokens": 1475
+        }
+      },
+      "model_provider": "openai",
+      "model_name": "gpt-6-luna",
+      "system_fingerprint": null,
+      "id": "chatcmpl-EpsGOvjOXuziBJDTcr7P2lvyIqtC2",
+      "service_tier": "default",
+      "finish_reason": "stop",
+      "logprobs": null,
+      "step": "EmailDraft"
+    },
+    {
+      "token_usage": {
+        "completion_tokens": 345,
+        "prompt_tokens": 2377,
+        "total_tokens": 2722,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 316,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 1072,
+          "cached_tokens": 1302
+        }
+      },
+      "model_provider": "openai",
+      "model_name": "gpt-6-luna",
+      "system_fingerprint": null,
+      "id": "chatcmpl-EpsGTFLEkDztc29KQHwgspxKlEhGb",
+      "service_tier": "default",
+      "finish_reason": "stop",
+      "logprobs": null,
+      "step": "EmailEvaluation"
+    }
+  ]
+}

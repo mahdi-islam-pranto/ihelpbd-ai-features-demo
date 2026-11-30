@@ -1,0 +1,187 @@
+{
+  "status": "success",
+  "email_type": "general",
+  "evaluation": "needs_improvement",
+  "evaluation_score": 7,
+  "evaluation_feedback": "Issues:\n- The call to action is repeated: the draft asks the recipient to proceed and then asks them to confirm interest and arrange signing.\n- The formal greeting does not follow the required format for a recipient whose gender is known.\n\nHow to fix:\nUse “Dear Ms. Akter,” as the greeting. Keep one clear call to action, and remove the other request; for example, ask Farhana to confirm whether she wants to retain the current rate. The signing condition can remain in the body as information, without repeating it as a second ask.",
+  "evaluation_attempts": 3,
+  "previous_email_summary": "",
+  "previous_call_summary": "",
+  "previous_message_summary": "",
+  "previous_tasks_summary": "",
+  "previous_followups_summary": "",
+  "previous_notes_summary": "",
+  "lead_analysis": {},
+  "generated_email": {
+    "subject": "iHelp CRM Pricing Update for 2027",
+    "greeting": "Dear Farhana Akter,",
+    "body": "iHelp CRM’s per-user monthly price will change on 1 January 2027, from BDT 900 to BDT 1,000 per user per month. The increase comes with the new AI features released this year.\n\nBrightPath Academy can retain the current rate of BDT 900 per user per month for 12 months if its contract is signed before 31 December 2026. To qualify, the contract must be signed before that date; signing on 31 December will not meet the stated condition. This provides an opportunity to keep the current monthly rate for the first 12 months of the contract.\n\nPlease let us know if you would like to proceed, so there is time to complete the contract signing before 31 December 2026.",
+    "call_to_action": "If you would like to retain the current rate, please confirm your interest and arrange for the contract to be signed before 31 December 2026.",
+    "closing": "Kind regards,",
+    "signature": "Mahdi Islam\nAccount Executive | iHelp CRM\n+880 1700 000001 | mahdi@ihelpcrm.com\nwww.ihelpcrm.com",
+    "full_email": "Dear Farhana Akter,\n\niHelp CRM’s per-user monthly price will change on 1 January 2027, from BDT 900 to BDT 1,000 per user per month. The increase comes with the new AI features released this year.\n\nBrightPath Academy can retain the current rate of BDT 900 per user per month for 12 months if its contract is signed before 31 December 2026. To qualify, the contract must be signed before that date; signing on 31 December will not meet the stated condition. This provides an opportunity to keep the current monthly rate for the first 12 months of the contract.\n\nPlease let us know if you would like to proceed, so there is time to complete the contract signing before 31 December 2026.\n\nIf you would like to retain the current rate, please confirm your interest and arrange for the contract to be signed before 31 December 2026.\n\nKind regards,\nMahdi Islam\nAccount Executive | iHelp CRM\n+880 1700 000001 | mahdi@ihelpcrm.com\nwww.ihelpcrm.com",
+    "crm_points_used": [
+      "From 1 January 2027, the per-user monthly price changes from BDT 900 to BDT 1,000.",
+      "The price increase comes with the new AI features released this year.",
+      "Contracts signed before 31 December retain the current price for 12 months."
+    ]
+  },
+  "openai_api_metadata": [
+    {
+      "token_usage": {
+        "completion_tokens": 248,
+        "prompt_tokens": 1344,
+        "total_tokens": 1592,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 1341,
+          "cached_tokens": 0
+        }
+      },
+      "model_provider": "openai",
+      "model_name": "gpt-6-luna",
+      "system_fingerprint": null,
+      "id": "chatcmpl-EpsE5GbI96lOUwBWZBBeTqCZQzwOO",
+      "service_tier": "default",
+      "finish_reason": "stop",
+      "logprobs": null,
+      "step": "EmailDraft"
+    },
+    {
+      "token_usage": {
+        "completion_tokens": 469,
+        "prompt_tokens": 1784,
+        "total_tokens": 2253,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 285,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 479,
+          "cached_tokens": 1302
+        }
+      },
+      "model_provider": "openai",
+      "model_name": "gpt-6-luna",
+      "system_fingerprint": null,
+      "id": "chatcmpl-EpsE8lxbXsB9RQymjeBIw0Ug48jHL",
+      "service_tier": "default",
+      "finish_reason": "stop",
+      "logprobs": null,
+      "step": "EmailEvaluation"
+    },
+    {
+      "token_usage": {
+        "completion_tokens": 290,
+        "prompt_tokens": 1681,
+        "total_tokens": 1971,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 575,
+          "cached_tokens": 1103
+        }
+      },
+      "model_provider": "openai",
+      "model_name": "gpt-6-luna",
+      "system_fingerprint": null,
+      "id": "chatcmpl-EpsEC644Pi58YUePIFX6czG5Cu3IU",
+      "service_tier": "default",
+      "finish_reason": "stop",
+      "logprobs": null,
+      "step": "EmailDraft"
+    },
+    {
+      "token_usage": {
+        "completion_tokens": 342,
+        "prompt_tokens": 1821,
+        "total_tokens": 2163,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 209,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 516,
+          "cached_tokens": 1302
+        }
+      },
+      "model_provider": "openai",
+      "model_name": "gpt-6-luna",
+      "system_fingerprint": null,
+      "id": "chatcmpl-EpsEGqIcUKSECmwMsjdWvuFxaoF27",
+      "service_tier": "default",
+      "finish_reason": "stop",
+      "logprobs": null,
+      "step": "EmailEvaluation"
+    },
+    {
+      "token_usage": {
+        "completion_tokens": 218,
+        "prompt_tokens": 1688,
+        "total_tokens": 1906,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 582,
+          "cached_tokens": 1103
+        }
+      },
+      "model_provider": "openai",
+      "model_name": "gpt-6-luna",
+      "system_fingerprint": null,
+      "id": "chatcmpl-EpsEKxR5D8j9VbpC2EPAlstRzzYmg",
+      "service_tier": "default",
+      "finish_reason": "stop",
+      "logprobs": null,
+      "step": "EmailDraft"
+    },
+    {
+      "token_usage": {
+        "completion_tokens": 489,
+        "prompt_tokens": 1752,
+        "total_tokens": 2241,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 369,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 447,
+          "cached_tokens": 1302
+        }
+      },
+      "model_provider": "openai",
+      "model_name": "gpt-6-luna",
+      "system_fingerprint": null,
+      "id": "chatcmpl-EpsEMcZOWOcLRo1ynWffXXHIMWLhl",
+      "service_tier": "default",
+      "finish_reason": "stop",
+      "logprobs": null,
+      "step": "EmailEvaluation"
+    }
+  ]
+}

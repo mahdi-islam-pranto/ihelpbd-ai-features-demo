@@ -1,0 +1,156 @@
+{
+  "status": "success",
+  "email_type": "customized",
+  "evaluation": "approved",
+  "evaluation_score": 8,
+  "evaluation_feedback": "Issues:\n- The closing paragraph makes two requests: confirm whether the payment option resolves the concern, then seek the principal’s sign-off. This is more than one clear next step.\n\nHow to fix:\nCombine the requests into one specific next step, such as asking Farhana to confirm by Thursday whether the quarterly arrangement works and, if it does, whether she can proceed with the principal’s sign-off.",
+  "evaluation_attempts": 1,
+  "previous_email_summary": "On 12 Nov, Mahdi sent a quotation for 15 counselor seats with SMS campaigns, billed annually at BDT 380,000. On 20 Nov, Farhana said the features fit but asked about flexibility because the annual amount was above this year's approved amount.",
+  "previous_call_summary": "Farhana described receiving about 300 inquiries a day during admission season from Facebook and phone, with counselors sometimes missing callbacks and tracking split across individual Google Sheets. She said they must be ready before admission season starts 10 Jan. On 24 Nov, she clarified that paying the full year upfront—not the total price—was the real problem. Mahdi said he would check payment options; Farhana said she could obtain the principal's sign-off this week if the issue is resolved.",
+  "previous_message_summary": "On 27 Nov, Farhana asked for an update on payment options and said the principal would be in the office until Thursday.",
+  "previous_tasks_summary": "The quotation task is complete. The task to get approval for quarterly billing is marked complete, and internal notes say finance approved 4 quarterly payments of BDT 95,000 each, preserving the BDT 380,000 annual total.",
+  "previous_followups_summary": "Reply to Farhana with payment options is due today, 30 Nov, and remains the key open follow-up. The principal is expected to be in the office through Thursday, 3 Dec.",
+  "previous_notes_summary": "Internal notes state that quarterly billing is approved at 4 x BDT 95,000 with no price discount. An onboarding slot is reserved for 16–18 Dec.",
+  "lead_analysis": {
+    "email_summary": "On 12 Nov, Mahdi sent a quotation for 15 counselor seats with SMS campaigns, billed annually at BDT 380,000. On 20 Nov, Farhana said the features fit but asked about flexibility because the annual amount was above this year's approved amount.",
+    "call_summary": "Farhana described receiving about 300 inquiries a day during admission season from Facebook and phone, with counselors sometimes missing callbacks and tracking split across individual Google Sheets. She said they must be ready before admission season starts 10 Jan. On 24 Nov, she clarified that paying the full year upfront—not the total price—was the real problem. Mahdi said he would check payment options; Farhana said she could obtain the principal's sign-off this week if the issue is resolved.",
+    "message_summary": "On 27 Nov, Farhana asked for an update on payment options and said the principal would be in the office until Thursday.",
+    "task_summary": "The quotation task is complete. The task to get approval for quarterly billing is marked complete, and internal notes say finance approved 4 quarterly payments of BDT 95,000 each, preserving the BDT 380,000 annual total.",
+    "followup_summary": "Reply to Farhana with payment options is due today, 30 Nov, and remains the key open follow-up. The principal is expected to be in the office through Thursday, 3 Dec.",
+    "notes_summary": "Internal notes state that quarterly billing is approved at 4 x BDT 95,000 with no price discount. An onboarding slot is reserved for 16–18 Dec.",
+    "interaction_timeline": "On 5 Nov, Farhana described inquiry-tracking challenges and the need to be ready before 10 Jan; Mahdi suggested planning onboarding in the third week of December. Mahdi sent the annual quotation on 12 Nov, and Farhana raised the approved-budget concern by email on 20 Nov. On 24 Nov, she clarified that upfront payment was the blocker and said she could seek principal sign-off this week if payment options were workable. Her latest message, on 27 Nov, asked for an update while the principal was in office until Thursday.",
+    "last_interaction": "SMS, 27 Nov 2026: Farhana asked for an update on payment options and noted the principal was in office until Thursday.",
+    "relationship_stage": "proposal / negotiation",
+    "lead_sentiment": "Interested and potentially ready to proceed: she said the features meet their needs and offered to seek the principal's sign-off if upfront payment can be addressed.",
+    "needs_and_pain_points": [
+      "Track roughly 300 daily admission inquiries from Facebook and phone during admission season.",
+      "Reduce missed counselor callbacks.",
+      "Give the team a shared view instead of separate Google Sheets per counselor.",
+      "Be ready before admission season begins on 10 Jan.",
+      "Avoid paying the full annual amount upfront."
+    ],
+    "objections_or_concerns": [
+      "Full-year upfront payment is the stated blocker; the total price itself was described as not the real problem.",
+      "Her 20 Nov email also said the annual amount was above what BrightPath had approved for this year; quarterly billing preserves the same annual total, so confirm whether that resolves her concern."
+    ],
+    "commitments_owed_to_lead": [
+      "Send Farhana the approved payment options; follow-up is due today, 30 Nov."
+    ],
+    "commitments_owed_by_lead": [
+      "If payment arrangements can be sorted out, Farhana said she can obtain the principal's sign-off this week."
+    ],
+    "key_facts": [
+      "Farhana Akter is Head of Admissions at BrightPath Academy.",
+      "The quotation covers 15 counselor seats with SMS campaigns at BDT 380,000 per year.",
+      "Finance approved quarterly billing: 4 payments of BDT 95,000, with no discount and the same annual total.",
+      "BrightPath's admission season starts on 10 Jan.",
+      "An onboarding slot is reserved for 16–18 Dec.",
+      "Farhana said the principal is in office until Thursday, 3 Dec."
+    ],
+    "internal_only_info": [
+      "Finance approval and the reserved onboarding slot are recorded in internal notes; confirm these details are cleared to share before presenting them as firm commitments."
+    ],
+    "things_to_avoid": [
+      "Do not offer or imply a discount; the approved option changes payment timing, not the annual price.",
+      "Do not treat quarterly billing as a solution to the separate budget-approval concern without confirming with Farhana.",
+      "Do not ask again whether upfront payment is the issue; she already clarified this."
+    ],
+    "recommended_email_angle": "Lead with the approved option: four quarterly payments of BDT 95,000, totaling the quoted BDT 380,000 per year, and be clear that the annual price is unchanged. Ask whether this resolves the payment concern and, if so, invite her to secure the principal's sign-off by Thursday; respond promptly to her pending request and avoid implying that the onboarding slot is confirmed unless it is cleared to share."
+  },
+  "generated_email": {
+    "subject": "Quarterly Payment Option for BrightPath",
+    "greeting": "Hi Farhana,",
+    "body": "Following your message on Friday asking for an update, I wanted to share a payment option for the annual quotation covering 15 counselor seats and SMS campaigns. It would split the BDT 380,000 annual total into four quarterly payments of BDT 95,000 each. The annual price stays the same; this changes the payment timing, not the total cost.\n\nI understand you also mentioned that the annual amount is above BrightPath’s approved budget for this year, so I don’t want to assume quarterly billing addresses that separate concern. With admission season starting on 10 January, I’m keen to help you determine whether this arrangement works for BrightPath and keep the decision moving while the principal is in the office through Thursday, 3 December.",
+    "call_to_action": "Would four quarterly payments of BDT 95,000 resolve the payment concern? If so, could you seek the principal’s sign-off by Thursday?",
+    "closing": "Best regards,",
+    "signature": "Mahdi Islam\nAccount Executive | iHelp CRM\n+880 1700 000001 | mahdi@ihelpcrm.com\nwww.ihelpcrm.com",
+    "full_email": "Hi Farhana,\n\nFollowing your message on Friday asking for an update, I wanted to share a payment option for the annual quotation covering 15 counselor seats and SMS campaigns. It would split the BDT 380,000 annual total into four quarterly payments of BDT 95,000 each. The annual price stays the same; this changes the payment timing, not the total cost.\n\nI understand you also mentioned that the annual amount is above BrightPath’s approved budget for this year, so I don’t want to assume quarterly billing addresses that separate concern. With admission season starting on 10 January, I’m keen to help you determine whether this arrangement works for BrightPath and keep the decision moving while the principal is in the office through Thursday, 3 December.\n\nWould four quarterly payments of BDT 95,000 resolve the payment concern? If so, could you seek the principal’s sign-off by Thursday?\n\nBest regards,\nMahdi Islam\nAccount Executive | iHelp CRM\n+880 1700 000001 | mahdi@ihelpcrm.com\nwww.ihelpcrm.com",
+    "crm_points_used": [
+      "Farhana asked for an update on payment options on 27 November.",
+      "The quotation covers 15 counselor seats with SMS campaigns at BDT 380,000 per year.",
+      "Quarterly billing is four payments of BDT 95,000, with the same annual total and no discount.",
+      "Farhana said the annual amount was above this year's approved budget and the principal would be in the office until 3 December.",
+      "BrightPath’s admission season starts on 10 January."
+    ]
+  },
+  "openai_api_metadata": [
+    {
+      "token_usage": {
+        "completion_tokens": 1084,
+        "prompt_tokens": 1916,
+        "total_tokens": 3000,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 693,
+          "cached_tokens": 1220
+        }
+      },
+      "model_provider": "openai",
+      "model_name": "gpt-6-luna",
+      "system_fingerprint": null,
+      "id": "chatcmpl-EpsFxcbmwm5xD9q9Bdu1eakpUZdHn",
+      "service_tier": "default",
+      "finish_reason": "stop",
+      "logprobs": null,
+      "step": "LeadAnalysis"
+    },
+    {
+      "token_usage": {
+        "completion_tokens": 599,
+        "prompt_tokens": 2418,
+        "total_tokens": 3017,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 274,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 940,
+          "cached_tokens": 1475
+        }
+      },
+      "model_provider": "openai",
+      "model_name": "gpt-6-luna",
+      "system_fingerprint": null,
+      "id": "chatcmpl-EpsG71DnXGKxAnKKVOuJiPjxM6frP",
+      "service_tier": "default",
+      "finish_reason": "stop",
+      "logprobs": null,
+      "step": "EmailDraft"
+    },
+    {
+      "token_usage": {
+        "completion_tokens": 581,
+        "prompt_tokens": 2557,
+        "total_tokens": 3138,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 478,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 1252,
+          "cached_tokens": 1302
+        }
+      },
+      "model_provider": "openai",
+      "model_name": "gpt-6-luna",
+      "system_fingerprint": null,
+      "id": "chatcmpl-EpsGCU54vxNzKuhZQurGQ1fIM9ozw",
+      "service_tier": "default",
+      "finish_reason": "stop",
+      "logprobs": null,
+      "step": "EmailEvaluation"
+    }
+  ]
+}

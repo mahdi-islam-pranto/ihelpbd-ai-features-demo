@@ -289,6 +289,50 @@ FEATURES: list[Feature] = [
                           "Checking tasks & follow-ups", "Building today's plan"],
     ),
     Feature(
+        slug="email-agent",
+        name="AI Email Agent",
+        short_name="Email Agent",
+        category="Sales Intelligence",
+        icon="mail",
+        tagline="Ready-to-send emails: from a quick brief, or tailored to a lead's whole CRM history.",
+        description=(
+            "Tell the agent what the email should say. A General email is written from your brief alone, "
+            "like a writing assistant. A Customized email first reads the lead's CRM history (emails, call "
+            "transcripts, messages, tasks, follow-ups and notes) so it references what was really said, keeps "
+            "internal notes private and avoids repeating questions. An AI reviewer scores each draft and sends "
+            "it back for rewriting until it passes. Edit the result, then copy it or open it in your mail app."
+        ),
+        env_prefix="EMAIL_AGENT",
+        run_label="Write email",
+        docs_file="email_agent.md",
+        theme="mail",
+        history_hint="Search recipient, company, subject…",
+        input_template="inputs/email_agent.html",
+        scripts=["js/email_view.js", "js/email_input.js"],
+        styles=["css/email_agent.css"],
+        highlights=[
+            "General emails from a short brief, in any tone and language",
+            "Customized emails built on the lead's full CRM history",
+            "Lead analysis: sentiment, pain points, what to avoid",
+            "Internal-only notes kept out of the email",
+            "AI reviewer scores every draft and rewrites until it passes",
+            "Edit, copy, or open in Gmail / Outlook / your mail app",
+        ],
+        steps=[
+            "Pick General or Customized and choose the lead",
+            "Describe what the email should say, then set tone and length",
+            "AI analyzes the lead (Customized), drafts and reviews the email",
+            "Edit the draft and send it from your own mailbox",
+        ],
+        use_cases=[
+            {"title": "Sales reps", "text": "Follow-ups that pick up exactly where the last call left off."},
+            {"title": "Account managers", "text": "Renewals, notices and reminders written in seconds."},
+            {"title": "Support teams", "text": "Clear, polite announcements in English or Bangla."},
+        ],
+        processing_steps=["Reading the brief", "Analyzing the lead's CRM history", "Drafting the email",
+                          "AI reviewer checking the draft"],
+    ),
+    Feature(
         slug="customer-support-chatbot",
         name="Customer Support Chatbot",
         short_name="Support Chatbot",
